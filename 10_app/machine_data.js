@@ -206,13 +206,18 @@ window.MACHINE = {
 
     /* ---- ep4 chapter-paired posts (gauntlet round 1, 2026-11-07). Ideation:
             each pairs with an ep4 chapter; titles are candidates, Turner's call. ---- */
-    { id: "p6", title: "Start an Agent Resources Department", stage: "idea", source: "ep4",
+    { id: "p6", title: "The Agent Human Resources Department", stage: "idea", source: "ep4",
+      subtitleCandidate: "Start an Agent Resources Department",
+      titleNote: "Title = the spoken chapter name, exactly (Turner 2026-11-17: \"keep chapter names the same\"). Old title kept as a subtitle candidate. Outline: ~/PodcastDraftBackups/editorial/ep4_paired_post_scaffolds.md §1.",
       chapterLink: "ep4 chapter 1 — episode timestamp 0:25 (tape 33:59–42:36)",
       summary: "OPERATOR LOCK (round 2). The pitch for what AR should be: Jeremy coins the department — intake interview, role statements, rubric reviews, XP/level-32 maturity — and Turner adds the ROI gate before any new agent spins up. Alt title: \"We Don't Need HR, We Need an Agent Resources Department.\" Guard: never quote \"first agent decides if the next deserves to exist\" — not on tape." },
     { id: "p7", title: "Simple Rules for a Self-Improving Team", stage: "idea", source: "ep4",
+      titleNote: "Title = the spoken chapter name, exactly (Turner 2026-11-17). Already matched. Outline: ~/PodcastDraftBackups/editorial/ep4_paired_post_scaffolds.md §2.",
       chapterLink: "ep4 chapter 2 — episode timestamp 9:13 (tape 47:00–54:00)",
       summary: "OPERATOR LOCK (round 2): the self-growing team. Deep Simplicity (complexity from simple rules) → versioned factory template → the telephone test as the receipt: rules don't decay down a chain, they accrete (7–8 invented directives per hop). The command-center visualizer / zoom-the-floor material (6:45–16:25, 99:53–111:46) feeds this post's crafting direction: visibility is the precondition for self-growth." },
-    { id: "p8", title: "Ten Verified Runs, Then I Stop Checking", stage: "idea", source: "ep4",
+    { id: "p8", title: "Delegation, Relinquishment, and Levelling Up Agents", stage: "idea", source: "ep4",
+      subtitleCandidate: "Ten Verified Runs, Then I Stop Checking",
+      titleNote: "Title = the spoken chapter name, exactly (Turner 2026-11-17: \"keep chapter names the same\"). Old title kept as a subtitle candidate. HONESTY FLAG: it reads as a shipped practice. The graduation is not built (on tape 18:52, 19:48) and the publish routine has 1 run, so Turner should reword it or frame it as a commitment. Outline: ~/PodcastDraftBackups/editorial/ep4_paired_post_scaffolds.md §3.",
       chapterLink: "ep4 chapter 3 — episode timestamp 13:35 (tape 85:11–90:27)",
       summary: "Delegated work comes back to you; relinquished work doesn't. The ten-verified-runs graduation ceremony — presented as a proposed discipline (Turner admits on tape he hasn't built it, 88:19), never as a shipped system. Gauntlet Borda winner (43 pts, on all six ballots)." },
 
