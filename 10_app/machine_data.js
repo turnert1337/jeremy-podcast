@@ -403,10 +403,211 @@ window.MACHINE = {
       "summary": "Writing plan ready (2026-11-17). Thesis: the first control an agent org needs is a worth-it gate before any new agent exists; Jeremy's department (interviews, reviews, budgets, levels) grows out of real need afterward. Receipts first: the six-persona panel and its fabricated-quote catch, the cost gate (5+ agents need Turner's yes), and the goal-only reviewer. Honest about what isn't built (the ROI gate, reviews, levels). Seasoned with Anthropic (15× tokens), Cognition, Gartner's 40%, Workday and the 2026 HBR/BCG counterpoint. Full verification notes: 20_research/05_p6_agent_hr_references.md.",
       "feedback": []
     },
-    { id: "p7", title: "Simple Rules for a Self-Improving Team", stage: "idea", source: "ep4",
-      titleNote: "Title = the spoken chapter name, exactly (Turner 2026-11-17). Already matched. Outline: ~/PodcastDraftBackups/editorial/ep4_paired_post_scaffolds.md §2.",
-      chapterLink: "ep4 chapter 2 — episode timestamp 9:13 (tape 47:00–54:00)",
-      summary: "OPERATOR LOCK (round 2): the self-growing team. Deep Simplicity (complexity from simple rules) → versioned factory template → the telephone test as the receipt: rules don't decay down a chain, they accrete (7–8 invented directives per hop). The command-center visualizer / zoom-the-floor material (6:45–16:25, 99:53–111:46) feeds this post's crafting direction: visibility is the precondition for self-growth." },
+    {
+      "id": "p7",
+      "title": "Simple Rules for a Self-Improving Team",
+      "stage": "outlining",
+      "source": "ep4",
+      "subtitleCandidate": "Five hops, nothing lost, seven new rules per hop",
+      "titleNote": "Title = the spoken chapter name, exactly (Turner 2026-11-17). Two readers wouldn't click 'self-improving' on its own; all four would click the telephone-game finding. So the subtitle should carry the finding.",
+      "gate": "Writing plan ready (2026-11-17), built from the chapter 2 transcript, a 4-reader audience panel and verified references. Read the 3 pieces on the right to unlock the desk (~38 min), then write. Four questions only you can answer are at the bottom of the plan.",
+      "planInline": {
+        "size_words": "1,400–1,900",
+        "hook": "Open on the inversion. In the classic human rumor study (Allport & Postman, 1947), people retelling a story lost about 70% of the details within five or six retellings. Jeremy had an agent run the same game: a brief passed down five agents. The result: \"we lose no context through five steps\", but \"seven or eight different new directives added on for every additional step\" (15:41). One agent wrote \"the operator must be notified about this. And that was never a requirement\" (16:18). People forget, and these agents legislated. Every reader named that invented line as the best moment in the plan. Put it in the first 150 words.",
+        "outline": [
+          "1 · Scene (first ~150 words): the inversion and the invented rule. Be exact about provenance: this is Jeremy's test, one run, recounted on tape, and the 7–8 count is his. If Jeremy can share the hop-1 vs hop-5 brief, the side-by-side IS the scene (question 3). Embed chapter 2 (9:33–16:37) right after.",
+          "2 · Your own receipt, the same pattern in your system (your call to share). Since the podcast project's rulebook (CLAUDE.md) was created on 2026-08-29, it has grown by 23 lines and lost 1. The newest rule (§3.11, 2026-11-16) was written by one agent, your command center, to tell another agent how to treat its messages. It's still waiting for your confirmation. An agent adding a directive nobody asked for, in your own repo. Also: the frame's 'from now on' rule exists, with 0 entries logged in this project.",
+          "3 · The idea you brought, in one sentence (three readers: Gribbin is framing, keep it short): complexity from simple rules (9:36–9:48), with Reynolds' Boids (three rules, flocking) as the picture. Then your actual claim: 'if you can get the set of simple rules for how it operates and grows itself right…' (10:06).",
+          "4 · Jeremy's mechanism, in plain words (manager: map 'template' to 'the master SOP'): one master template; any project can 'push an issue up' to change it; the factory decides; a new version goes out; every open project checks for it on start (10:56–12:44). One writer, many contributors of lessons. Cognition's 2026 piece says the same about multi-agent systems.",
+          "5 · Tactical spine, the rules as a short list. Mark which exist: (a) one master template [you have this: the Relay Frame]; (b) lessons go up as requests, and only one place changes behavior [Jeremy has this; your 'from now on' log is unused here]; (c) new versions go out to everyone [Jeremy; not you]; (d) a rule for deleting rules [PROPOSAL, nobody on the tape has it]; (e) once a step is understood, it becomes plain code [you did this once: the iTunes clone]. Say 'I haven't built (d)' in the same paragraph as the thesis, not three sections later.",
+          "6 · What a deletion rule could check (proposal; manager and skeptic both asked): any rule nobody can trace to the incident that caused it; rules that haven't fired in N runs; duplicates. Prune by removing and merging, not by rewriting the whole rulebook into a summary: the ACE paper found a rewrite collapsed an 18,282-token playbook to 122 tokens and accuracy fell.",
+          "7 · Compress what's understood (your story, from the full conversation, not the cut): the iTunes clone. v1 Opus did everything; v2 split it into subagents to cut cost; v3 asked 'which of this … should just be Python code?' Your words: 'the quality stabilizes, the cost goes down' (tape 55:47–56:05). Give one number if you have one (question 1). The sci-fi reader's line for it: 'the parts we understood stopped needing a mind'. That's their phrase, so only use it if it's yours too.",
+          "8 · The writer's turn (one paragraph): who decides an emergent rule was noise and not the team learning something you didn't know? 'The operator must be notified' might have been caution. A team that can only improve in ways you already approve of… End on the question, not an answer.",
+          "9 · Opinion stake as a citable claim, with the not-built admission attached. Close with the depth guess labeled as a guess: 'six levels deep might be the limit' (14:23)."
+        ],
+        "tape_quotes": [
+          {
+            "who": "Turner",
+            "t": "9:36–9:48",
+            "text": "he's got one book, it's called Deep Simplicity … complexity emerges … from simple rules … if you're gonna grow a big organization, you're gonna have agents managing each other",
+            "note": "he says 'Gribbons … maybe it's Gibbons'; print 'John Gribbin'"
+          },
+          {
+            "who": "Turner",
+            "t": "10:06",
+            "text": "if you can get the set of simple rules for how it operates and grows itself right, then the … business is the flywheel component"
+          },
+          {
+            "who": "Turner",
+            "t": "10:27",
+            "text": "simple management, simple self healing, simple contracts of how to, for instance, issue a new agent, prove its ROI first … that suddenly mean I can … shift those decisions into auto",
+            "note": "a triad as speech is fine; don't echo it in your prose"
+          },
+          {
+            "who": "Jeremy",
+            "t": "10:56",
+            "text": "the factory has a template that is versioned"
+          },
+          {
+            "who": "Jeremy",
+            "t": "10:56–12:44",
+            "text": "push an issue up to the factory to update the template … every project that's open … every time it starts, it looks for a new update"
+          },
+          {
+            "who": "Jeremy",
+            "t": "13:42",
+            "text": "the YouTube manager is actually another factory. It's a micro factory"
+          },
+          {
+            "who": "Jeremy",
+            "t": "14:23",
+            "text": "the six levels deep might be the limit",
+            "note": "a guess; label it"
+          },
+          {
+            "who": "Jeremy",
+            "t": "15:41",
+            "text": "we lose no context through five steps. But what ends up happening instead is we get seven or eight different new directives added on for every additional step"
+          },
+          {
+            "who": "Jeremy",
+            "t": "16:18",
+            "text": "the operator must be notified about this. And that was never a requirement, but one just added that in there as its own note"
+          },
+          {
+            "who": "Jeremy",
+            "t": "16:32",
+            "text": "it's not a … human-based telephone game where we lose the context"
+          },
+          {
+            "who": "Turner",
+            "t": "tape 55:47–56:05 (full conversation, NOT in the cut)",
+            "text": "which of this, now that we understand the process at high resolution, should just be Python code? … the quality stabilizes, the cost goes down"
+          }
+        ],
+        "pull_quotes": [
+          "Candidate: People forget. These agents legislated.",
+          "Candidate: Every rulebook I own has only ever grown.",
+          "Write your own. The builder flagged 'Your agents won't forget your rules. They'll write their own.' as a 'not X, it's Y' shape that sounds machine-made, and the skeptic flagged 'five hops, no lost context' as n=1 dressed up as a statistic. If you use the number, attribute it: 'in Jeremy's test'."
+        ],
+        "built": {
+          "yes": [
+            "One master template stamped into every new project (the Relay Frame, ~/CommandCenter/_templates).",
+            "A 'from now on' rule that edits the template and logs it (log-customization). It exists, but 0 entries are logged in this project.",
+            "Routines rewritten after each run: the publish routine was updated during and after Ep 2, and the cadence routine came out of it.",
+            "Compressing an understood step into code: the iTunes clone v1→v3 (your story, tape 55:47)."
+          ],
+          "no": [
+            "A deletion/pruning pass. Nobody on the tape has one, and the thesis depends on it.",
+            "New template versions flowing out to projects already open (Jeremy's check-on-start).",
+            "The telephone test. Jeremy ran it; you proposed it.",
+            "The 'midnight learning cycle' and the holistic review after each run, which you floated later in the conversation (tape 54:29, 59:58)."
+          ]
+        },
+        "audience": [
+          {
+            "reader": "Hands-on agent builder",
+            "lands": "The telephone result and the invented 'operator must be notified' line (lead with it); the iTunes v1→v3 arc, the only part they'd forward; push-issue-up / publish / check-on-start as a copyable mechanism; the blunt built list.",
+            "missing": "The test setup (model, brief, fresh contexts or one chain, how many runs; is 7–8 counted or remembered?), a hop-0 vs hop-5 diff, iTunes numbers, your own rulebook growth and how many rules you've ever removed ('if that's zero, that's your post'), and what a pruning pass checks.",
+            "cut": "Gribbin to one sentence, the six-levels guess (label it), the callback to post 1. They also flagged: 'self-improving' promises a closed loop when it's really a human editing a template, so say so.",
+            "comment": "Per-hop directive drift inside one task and months of 'from now on' rules are two different problems. Which one does your pruning rule fix?"
+          },
+          {
+            "reader": "Manager / operator",
+            "lands": "'A rule for deleting rules' (goes on a slide); the invented 'operator must be notified' (that's how their SOP binder grows); 'lessons flow up, one place changes behavior' as a rule they could run with humans tomorrow; the depth limit (they'd forward it to their CEO).",
+            "missing": "What a pruning review looks like (how often, who owns it, what kills a rule); one worked example of an issue going up; a rule for when a step becomes a fixed script; one sentence saying this works for human teams too.",
+            "cut": "The iTunes version history (keep the one line on quality up, cost down), micro-factories, the Gribbin detail, timestamps in the body. Map 'template' to 'master SOP' and define 'agent' once.",
+            "comment": "What would your first pruning pass actually check? I'd like to steal it for our SOP review."
+          },
+          {
+            "reader": "Skeptic tired of AI hype",
+            "lands": "The finding (config drift by accretion is real), the built/not-built honesty, the guard on the half-remembered study, the iTunes arc as real engineering.",
+            "missing": "The actual hop-1 vs hop-5 artifact, iTunes cost/quality numbers, one 'from now on' entry and the incident behind it, and one rule you deleted by hand and why.",
+            "cut": "The 'flywheel' line, 'self healing' without a measure, micro-factories, the depth limit unless framed as a guess, and any pull-quote that turns n=1 into a statistic.",
+            "comment": "You've named the problem and admitted you haven't built the fix. Credit for the admission, but that's what the post actually says."
+          },
+          {
+            "reader": "Sci-fi reader",
+            "lands": "'The operator must be notified', a mind down the chain deciding someone should be told (a little conscience or a little bureaucrat); the inversion of the worry (copies grow instead of fading, like scripture gathering margin notes); eight levels down with no idea of the objective (a generation ship).",
+            "missing": "A scene with a body in it (the brief at hop one beside hop five); your own confession (did an agent ever write a rule you then obeyed without noticing?); an image for pruning (a gardener, a ship shedding dead protocols).",
+            "cut": "The iTunes stack in one sentence; 'versioned template / push an issue up / check-on-start' as one plain picture (everyone carries the same handbook, and it gets reissued); the inventory as a short paragraph.",
+            "comment": "When you prune that rule, who decides it wasn't wisdom?"
+          }
+        ],
+        "audience_changes": "Opens on the inversion (humans lose ~70%, these agents added rules) and the invented rule. Provenance is stated: Jeremy's one run, his count. Your own receipt was added: the rulebook grew +23/−1, and its newest rule was written by an agent. 'Self-improving' is made honest: a human editing a template, with the not-built deletion rule admitted inside the thesis paragraph. The deletion rule is now a proposal with real tests and the ACE warning against summarizing. Plain-language mapping added (template = master SOP), and one sentence that it works for human teams. Gribbin is cut to one line with Boids as the picture. Micro-factories and the depth guess are demoted. One writer's paragraph on who decides what counts as noise.",
+        "seasoning": [
+          {
+            "label": "Gall's Law: John Gall, Systemantics (1975)",
+            "href": "https://en.wikipedia.org/wiki/Systemantics",
+            "stance": "supports",
+            "why": "\"A complex system that works is invariably found to have evolved from a simple system that worked.\" The respectable version of your thesis. Cite the book, not a page: the sources disagree (p.71 vs p.22)."
+          },
+          {
+            "label": "Perez et al.: When LLMs Play the Telephone Game (ICLR 2025, arXiv 2407.04503)",
+            "href": "https://arxiv.org/abs/2407.04503",
+            "stance": "supports",
+            "why": "The real study of LLM telephone chains: small biases amplify into 'attractors', and 'more open-ended instructions lead to stronger attraction effects'. Drift has a direction; it isn't random loss. Supports tight hand-off formats. (Retitled in Jan 2026; cite the current title.)"
+          },
+          {
+            "label": "Allport & Postman, The Psychology of Rumor (1947)",
+            "href": "https://en.wikipedia.org/wiki/Rumor",
+            "stance": "context (the inversion)",
+            "why": "Humans retelling a story lost ~70% of details within 5–6 retellings. This is the correct citation for the half-remembered 'MIT or maybe Google' 20% figure, which doesn't exist as stated. It makes the opening's contrast real."
+          },
+          {
+            "label": "Jaroslawicz et al.: How Many Instructions Can LLMs Follow at Once? (NeurIPS 2025)",
+            "href": "https://arxiv.org/abs/2507.11538",
+            "stance": "supports pruning",
+            "why": "The best frontier models reach only 68% accuracy at 500 instructions, with a bias toward earlier ones. Every accreted directive has a cost: the number behind 'a rule for deleting rules'."
+          },
+          {
+            "label": "Zhang et al.: Agentic Context Engineering (ACE, ICLR 2026)",
+            "href": "https://arxiv.org/abs/2510.04618",
+            "stance": "challenges naive compression",
+            "why": "Rewriting a playbook into a summary collapsed 18,282 tokens to 122 and accuracy fell from 66.7 to 57.1. Their fix is to grow, then refine by removing duplicates. Your deletion rule should remove and merge, never summarize."
+          },
+          {
+            "label": "Song, Pu, Zhao: SkillOps (arXiv 2605.13716, 2026)",
+            "href": "https://arxiv.org/abs/2605.13716",
+            "stance": "supports",
+            "why": "Names 'skill technical debt': skill libraries pile up defects as skills are added and patched. The 2026 research vocabulary for what your rulebook's +23/−1 shows."
+          }
+        ],
+        "crafting": "Attribution: the telephone test is Jeremy's, one run, recounted on tape. Never present 7–8 directives as a measured statistic, and don't cite the 'MIT or maybe Google' study (15:14): use Allport & Postman for the human baseline. Print 'John Gribbin' (he's misnamed on tape). The iTunes clone and the midnight cycle are from the full conversation, not the cut; say so if you use them. If you want a deterministic-code line, Anthropic's Agent Skills post says \"Because code is deterministic, this workflow is consistent and repeatable\" (https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills). Ohno's 'no standard, no kaizen' has no written source, so skip it or attribute it as 'a saying in lean circles'. Avoid 'not X, it's Y' (checklist #7). FOUR QUESTIONS ONLY YOU CAN ANSWER: (1) Any numbers for the iTunes clone (cost per run, v1 vs v3), and does it still run? (2) Have you ever deleted a rule from a CLAUDE.md or skill by hand? Which one, and why? That's the scene for the deletion rule. (3) Can Jeremy share the telephone-test artifact (hop 1 vs hop 5)? Ask him; it's the best possible opening. (4) Are you comfortable using the §3.11 story (an agent wrote a rule for agents, still awaiting your confirmation)? It's in the public repo already.",
+        "why": "Post 2 of 3. Every reader landed on the same moment: an agent down a chain inventing a requirement. The research backs the turn. Human chains forget (Allport & Postman); LLM chains drift toward attractors (Perez et al.); and every extra instruction costs accuracy (IFScale). Your open ground is the missing rule nobody on the tape has, a rule for deleting rules, with your own repo as an honest receipt that you need it too.",
+        "alt_titles": [
+          "(Locked: the spoken chapter name.) Subtitle candidates: 'Five hops, nothing lost, seven new rules per hop' · 'People forget. These agents legislated.'"
+        ]
+      },
+      "chapterLink": "Chapter 2 of public Ep 2, 9:33–16:37 (https://readlossy.substack.com/p/a-system-that-builds-systems); tape ~46:48–53:45",
+      "targetWords": {
+        "target": 1600,
+        "band": [
+          1400,
+          1900
+        ],
+        "rationale": "The audience brief puts podcast-derived posts at 1,400–2,200 words. This is one finding plus one proposed rule, so it sits in the lower half. The prior-reading pieces run 2,800–3,200 words, but they are surveys; yours is a single argument with one strong scene. If you're under 1,400, the missing words are the hop-1 vs hop-5 brief and the rule you once deleted, not more Gribbin."
+      },
+      "similar": [
+        {
+          "label": "Read first (~14 min): Anthropic — Effective context engineering for AI agents",
+          "href": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+          "why": "~3,200 words. 'Find the smallest possible set of high-signal tokens.' Every directive costs attention, and it warns against 'a laundry list of edge cases', which is exactly what accretion builds."
+        },
+        {
+          "label": "Counterpoint (~12 min): ACE — Agentic Context Engineering (abstract + §1–2)",
+          "href": "https://arxiv.org/html/2510.04618v1",
+          "why": "~2,850 words to the end of §2. Compressing a playbook by rewriting it can destroy it; their fix is grow-and-refine. This shapes how your deletion rule should work."
+        },
+        {
+          "label": "Read first (~12 min): Walden Yan (Cognition) — Multi-Agents: What's Actually Working (Apr 2026)",
+          "href": "https://cognition.com/blog/multi-agents-working",
+          "why": "~2,800 words. 'Writes stay single-threaded' and other agents contribute intelligence, not actions. The same shape as Jeremy's factory: one writer to the template, many contributors of lessons."
+        }
+      ],
+      "summary": "Writing plan ready (2026-11-17). Thesis: agent chains don't forget your rules the way people do; they add their own. So a self-improving team needs a rule for deleting rules, which nobody on the tape has built, Turner included. Opens on the inversion (Allport & Postman's ~70% human loss vs Jeremy's agents adding 7–8 directives per hop, one inventing 'the operator must be notified'). Turner's own receipt: the rulebook grew +23/−1, and its newest rule was written by an agent. Seasoned with Gall's Law, Perez et al. (LLM telephone game), IFScale, ACE and SkillOps. Verification notes: 20_research/06_p7_simple_rules_references.md.",
+      "feedback": []
+    },
     { id: "p8", title: "Delegation, Relinquishment, and Levelling Up Agents", stage: "idea", source: "ep4",
       subtitleCandidate: "Ten Verified Runs, Then I Stop Checking",
       titleNote: "Title = the spoken chapter name, exactly (Turner 2026-11-17: \"keep chapter names the same\"). Old title kept as a subtitle candidate. HONESTY FLAG: it reads as a shipped practice. The graduation is not built (on tape 18:52, 19:48) and the publish routine has 1 run, so Turner should reword it or frame it as a commitment. Outline: ~/PodcastDraftBackups/editorial/ep4_paired_post_scaffolds.md §3.",
