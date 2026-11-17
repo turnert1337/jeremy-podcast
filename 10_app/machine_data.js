@@ -41,7 +41,7 @@ window.MACHINE = {
       id: "ep3",
       title: "Ep 3 · The Cutting Room (chaptered excerpts)",
       recorded: "2026-10-10",
-      stage: "final edit/review",
+      stage: "shelved",
       stages: ["recording","processing","final edit/review","published"],
       stageIndex: 2,
       runtime: "20:46.8 · 3 chapters · River AI narrator",
@@ -51,23 +51,25 @@ window.MACHINE = {
         { label: "Build record", href: "reports/ep03_chaptered_episode.md" }
       ],
       posts: ["p1","p2","p3"],
-      note: "Final edit/review. Cut + VO done (edit 6acc15f6bd2b7feb98c7f836, rev 16). Remaining: your drag-reorder, the 104ms ear-check, a listen-through — then the export call is yours. The walkthrough view guides all of it."
+      note: "SHELVED 2026-11-17 (Turner: \"episode 3 - shelved, we are only working with podcasts that fit the mold of what we want to do at this point\"). Out of the publish queue, not deleted: the edit, VO and the p1–p3 posts stay as they are. Before shelving: final edit/review. Cut + VO done (edit 6acc15f6bd2b7feb98c7f836, rev 16). Remaining: your drag-reorder, the 104ms ear-check, a listen-through — then the export call is yours. The walkthrough view guides all of it."
     },
     {
       id: "ep4",
       title: "Ep 4 · A System That Builds Systems (public Ep 2)",
       recorded: "2026-11-07",
-      stage: "final edit/review",
+      stage: "published",
       stages: ["recording","processing","final edit/review","published"],
-      stageIndex: 2,
+      stageIndex: 3,
       runtime: "22:17 · 3 chapters · Eric AI narrator · In Practice theme + cards",
       links: [
+        { label: "▶ Listen (Substack) — public Ep 2", href: "https://readlossy.substack.com/p/a-system-that-builds-systems" },
+        { label: "Spotify — Ep 2", href: "https://open.spotify.com/episode/26hPoeq2WkxL2vLC8hal5l" },
         { label: "▶ Drafted episode — v7, 22:17 (play in Riverside editor)", href: "https://riverside.com/editor/ff632ab9-e8f9-4590-9f9a-b5494ada7044/6aefaf8bf693295f04217027/preview" },
         { label: "Riverside project (all edits + raw recording)", href: "https://riverside.com/dashboard/studios/turner-tomlinsons-studio/projects/6aef3164e4150ec6f5242a9c" },
         { label: "🔎 Gauntlet receipts (rounds 1 + 2 override)", view: "ep4gauntlet" }
       ],
       posts: ["p6","p7","p8"],
-      note: "V7 ASSEMBLED (edit 6aefaf8bf693295f04217027, rev 19, 22:17) — animated cards v2: FLOATING treatment (card drifts/rocks over a blurred blow-up of itself; phase-continuous across the theme→AI-intro cut). v6's zoom was rejected + its first upload rendered black in Riverside (missing resolution metadata — fixed, always pass resolution explicitly now). Carries from v5: narrator +3dB, 'read-lossy' pronunciation fix, locked intro master, outro fading in under 'That's a factory', theme, −13dB bridges, 177 filler mutes, Magic Audio. All earlier edits kept as reference. APPROVED 2026-11-16 (Turner + Jeremy). Exported MP3 (Riverside export 6afb72de78c6049d98aed383). Publish packet: ~/PodcastDraftBackups/editorial/ep4_public_ep2_publish_packet.md. Substack audio draft staged as public Ep 2 / S1 / full: readlossy.substack.com/publish/post/225286755. Remaining: MP3 attached (Turner drag or his in-chat OK to download) → Turner's publish click → verify RSS + Spotify."
+      note: "V7 ASSEMBLED (edit 6aefaf8bf693295f04217027, rev 19, 22:17) — animated cards v2: FLOATING treatment (card drifts/rocks over a blurred blow-up of itself; phase-continuous across the theme→AI-intro cut). v6's zoom was rejected + its first upload rendered black in Riverside (missing resolution metadata — fixed, always pass resolution explicitly now). Carries from v5: narrator +3dB, 'read-lossy' pronunciation fix, locked intro master, outro fading in under 'That's a factory', theme, −13dB bridges, 177 filler mutes, Magic Audio. All earlier edits kept as reference. PUBLISHED 2026-11-16 20:41 CT as public Ep 2 (S1, full, 22:17): https://readlossy.substack.com/p/a-system-that-builds-systems. RSS item verified (itunes:episode 2, duration 1337, audio/mpeg). On Spotify 2026-11-16 by 21:03 CT (~22 min after publish): https://open.spotify.com/episode/26hPoeq2WkxL2vLC8hal5l. Export 6afb72de78c6049d98aed383; packet ~/PodcastDraftBackups/editorial/ep4_public_ep2_publish_packet.md; routine 99_project_skills/06_publish_audio_episode.md."
     }
   ],
 

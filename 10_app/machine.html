@@ -563,7 +563,7 @@ function renderPodcast(){
         else if(i===deadAt){ cls+=' dead'; mark='✕'; }
         else cls+=' dead';
       } else if(i<ep.stageIndex){ cls+=' done'; mark='✓'; }
-      else if(i===ep.stageIndex){ ep.stage==='published' ? (cls+=' done', mark='✓') : (cls+=' now'); }
+      else if(i===ep.stageIndex){ ep.stage==='published' ? (cls+=' done', mark='✓') : ep.stage==='shelved' ? (mark='‖') : (cls+=' now'); }   // shelved = parked here, no pulse
       const node = `<span class="${cls}"><span class="pip">${mark}</span><small>${esc(s)}</small></span>`;
       if(i===0) return node;
       let ccls='conn';
