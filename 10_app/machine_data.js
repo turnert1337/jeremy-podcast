@@ -206,11 +206,203 @@ window.MACHINE = {
 
     /* ---- ep4 chapter-paired posts (gauntlet round 1, 2026-11-07). Ideation:
             each pairs with an ep4 chapter; titles are candidates, Turner's call. ---- */
-    { id: "p6", title: "The Agent Human Resources Department", stage: "idea", source: "ep4",
-      subtitleCandidate: "Start an Agent Resources Department",
-      titleNote: "Title = the spoken chapter name, exactly (Turner 2026-11-17: \"keep chapter names the same\"). Old title kept as a subtitle candidate. Outline: ~/PodcastDraftBackups/editorial/ep4_paired_post_scaffolds.md §1.",
-      chapterLink: "ep4 chapter 1 — episode timestamp 0:25 (tape 33:59–42:36)",
-      summary: "OPERATOR LOCK (round 2). The pitch for what AR should be: Jeremy coins the department — intake interview, role statements, rubric reviews, XP/level-32 maturity — and Turner adds the ROI gate before any new agent spins up. Alt title: \"We Don't Need HR, We Need an Agent Resources Department.\" Guard: never quote \"first agent decides if the next deserves to exist\" — not on tape." },
+    {
+      "id": "p6",
+      "title": "The Agent Human Resources Department",
+      "stage": "outlining",
+      "source": "ep4",
+      "subtitleCandidate": "Start an Agent Resources Department",
+      "titleNote": "Title = the spoken chapter name, exactly (Turner 2026-11-17: \"keep chapter names the same\"). Subtitle is your call; the reader panel says the subtitle/preview line has to carry the 'first job is saying no' angle, because the title alone reads like the vendor 'agent boss' pieces.",
+      "gate": "Writing plan ready (2026-11-17), built from the chapter 1 transcript, a 4-reader audience panel and verified references. Read the 3 pieces on the right to unlock the desk (~37 min), then write. Four questions only you can answer are at the bottom of the plan.",
+      "planInline": {
+        "size_words": "1,400–1,900",
+        "hook": "Open on your own receipt, not the podcast: the six-persona panel you spun up to pick this episode's chapters. Six agents, each given a one-line role (a lens), working without seeing each other, ranking 30 pitches, then gone. Then the concrete outcome that answers 'did it work, compared to what?': three of the six judges independently flagged a line that was nowhere on the tape (the 'first agent decides if the next deserves to exist' quote) before it could ship. Nobody hired them, reviewed them, or kept them. That's the scene the rest of the post interprets.",
+        "outline": [
+          "1 · Scene (first ~150 words): the six-agent panel, what it did, and the fabricated-quote catch. Give the cost if you can find it (see question 3). Embed chapter 1 (0:53–9:33) right after this beat.",
+          "2 · The question you asked on tape, framed as speculation, then answered: one person at the top of 'hundreds of thousands of agents' (1:26). Altman's one-person billion-dollar company is the backdrop (see seasoning). Your answer, in your words at 3:37 and 3:54: the limit isn't agent count, it's judgment and time. Keep this to one paragraph; three readers flagged the scale talk as hype unless you take it apart.",
+          "3 · Jeremy's coinage, credited (2:02): an agent resources department, with an interview, a review process, a budget, charters (2:13–2:42). One short paragraph. It's his design, and it's the title.",
+          "4 · Your turn, the thesis: the department should grow out of real need (4:14), and its first control is a worth-it check before any new agent exists (4:51). Two quotes maximum here; the panel said five in a row reads like a transcript.",
+          "5 · Receipts first (what you actually run), glossed in plain language: (a) a cost check before any multi-agent team spins up: the size and cost band are shown first, and 5 or more agents need your explicit yes; (b) an independent reviewer that sees only the goal and the result, never the builder's reasoning (audit language: separation of duties). Then the honest line: your gate checks cost, not return.",
+          "6 · Tactical spine, labeled as a PROPOSAL (not built): the worth-it gate as 4–5 questions with an ugly threshold you pick. Candidates from the panel: how often does this happen; minutes saved per run; what does one error cost; how will a run be checked, and by whom; who babysits it when it drifts. Gate production agents, not sandbox tinkering (that's your answer to Mollick's 'bias toward allowing' counterpoint).",
+          "7 · Jeremy's later stages, one short list, clearly 'not built': role statement + rubric reviews where the review rewrites the role, not the worker (6:18–6:36); levels as checked runs (your level 32, 8:26, a thought experiment); a failure budget, 'just not on expensive mistakes' (9:04). One line on XP at most.",
+          "8 · The writer's turn (one paragraph, the sci-fi reader's ask): the panel did a day's work and vanished. A review that rewrites the job instead of the worker. Ask one question you actually care about here, and don't answer all of them.",
+          "9 · Opinion stake, stated as a claim someone could argue with by name, then close. Full episode link in the footer."
+        ],
+        "tape_quotes": [
+          {
+            "who": "Turner",
+            "t": "1:26",
+            "text": "they constantly have hundreds of thousands of agents working and it's literally one person at the top"
+          },
+          {
+            "who": "Jeremy",
+            "t": "2:02",
+            "text": "we don't need a human resources department. We need a [pause] an agent resources department.",
+            "note": "strict verbatim has the stutter"
+          },
+          {
+            "who": "Jeremy",
+            "t": "2:13",
+            "text": "maybe it's a twenty minute interview with that agent … it needs its own review process"
+          },
+          {
+            "who": "Turner",
+            "t": "3:37",
+            "text": "I asked myself what's between me and my army of agents and it's … one practical need, right? … you don't wanna just build it for no reason."
+          },
+          {
+            "who": "Turner",
+            "t": "3:54",
+            "text": "saying no to a lot of things is a lot more valuable right now."
+          },
+          {
+            "who": "Turner",
+            "t": "4:04–4:14",
+            "text": "I find the ideas in the fertile ground that justifies a team that can maybe just build itself … an agent resources department like suddenly emerges really naturally from that."
+          },
+          {
+            "who": "Turner",
+            "t": "4:51",
+            "text": "just run a quick ROI on what this is supposed to do … give it a pass fail … Like an ROI check before you spin up yet another agent"
+          },
+          {
+            "who": "Turner",
+            "t": "6:18–6:36",
+            "text": "simple role statement and rubric is all the AI needs … modify the role statement for this role and reissue the role … a whole self healing loop on the role"
+          },
+          {
+            "who": "Turner",
+            "t": "8:26",
+            "text": "it's level 32 … it's done it and had it checked and verified that it did it right 32 times",
+            "note": "a thought experiment, not a running counter"
+          },
+          {
+            "who": "Jeremy",
+            "t": "9:04",
+            "text": "failing is learning. you just don't want it to fail on some expensive mistakes"
+          }
+        ],
+        "pull_quotes": [
+          "Candidate: The first department an agent org needs is the one that can say no.",
+          "Candidate: Level 32 should mean 32 checked runs.",
+          "Write your own. Two readers flagged the earlier candidates as 'not X, it's Y' cadence, and 'agents are free to hire' as false (they cost tokens, latency and review time). The 15× token figure in the seasoning is the honest version."
+        ],
+        "built": {
+          "yes": [
+            "A role-per-agent panel: the six-persona gauntlet that picked this episode's chapters, each with a written lens (ep4 gauntlet receipts).",
+            "An independent reviewer that sees only the goal and the deliverable (the validate motion).",
+            "A cost gate: every team motion shows its size and cost band before spawning, and 5+ agents need your explicit yes (CLAUDE.md §3.9)."
+          ],
+          "no": [
+            "The worth-it (ROI) pass/fail gate. Yours checks cost, not return.",
+            "Intake interviews, charters, per-agent budgets and periodic rubric reviews (Jeremy's design).",
+            "XP or levels. 'Level 32' is a thought experiment."
+          ]
+        },
+        "audience": [
+          {
+            "reader": "Hands-on agent builder",
+            "lands": "The cost gate with human approval at 5+ agents, the goal-only reviewer, levels as checked runs, and above all the admission that the gate checks cost, not return.",
+            "missing": "Real numbers: what the panel cost, whether it beat one agent ranking alone, how often the 5+ gate has said no, one failure story, and an ugly ROI rule.",
+            "cut": "Put receipts before Jeremy's unbuilt ideas; cut the hundreds-of-thousands line or label it as speculation. Flagged 'not X, it's Y' in the thesis and pull-quotes.",
+            "comment": "Show me the cost band for the six-agent panel and how often the 5+ gate has actually blocked you."
+          },
+          {
+            "reader": "Manager / operator",
+            "lands": "The worth-it check as a governance step they could propose Monday; checked runs as the way to trust an automation; the failure budget for risk conversations.",
+            "missing": "The gate itself as 5–6 questions with a threshold and an owner; one worked cost example; a sample role statement + rubric; a rule for one agent vs a team.",
+            "cut": "Most of the beat-4 quotes (keep two), the sci-fi-scale framing, the XP material. Gloss jargon: sub agents, spin up, validator, charters.",
+            "comment": "If you posted the five questions, I'd run our Q1 agent pilot requests through them this week."
+          },
+          {
+            "reader": "Skeptic tired of AI hype",
+            "lands": "The built/not-built honesty; the goal-only reviewer and the human approval step are real controls.",
+            "missing": "How many times the gate said no and whether it was right; one case where the reviewer caught something and one where it missed.",
+            "cut": "The HR metaphor where it isn't needed ('hired' agents are prompts), the self-healing line unless one loop is shown converging, most XP.",
+            "comment": "Your one shipped HR control is a rate limiter plus a change-approval step. How many times did it say no, and was it right?"
+          },
+          {
+            "reader": "Sci-fi reader (came for the fiction)",
+            "lands": "The six panelists who did a day's work and vanished; one person at the top as an image (god or lonely manager?); a review that rewrites the role, not the worker.",
+            "missing": "One scene where the gate actually said no, a specific agent you almost made and didn't, and the writer's voice: is the top of the pyramid power or vertigo?",
+            "cut": "Translate 'ROI pass/fail' to 'is this worth it?'; shrink the audit to a short paragraph.",
+            "comment": "You say the first job of agent HR is saying no. Isn't the second job deciding what we owe the ones we said yes to, even if the answer is 'nothing'?"
+          }
+        ],
+        "audience_changes": "Receipts moved ahead of Jeremy's ideas, and the unbuilt parts are grouped and labeled. The panel's fabricated-quote catch now answers 'it worked compared to what'. 'Agents are free to hire' is gone, replaced by the 15× token figure. The gate becomes a written proposal of 4–5 questions. Tape quotes are capped at two per beat. Jargon gets plain-language glosses. One writer's paragraph is added. Scale talk is reduced to one framed paragraph.",
+        "seasoning": [
+          {
+            "label": "Anthropic — Building effective AI agents (Dec 2024)",
+            "href": "https://www.anthropic.com/engineering/building-effective-agents",
+            "stance": "supports",
+            "why": "\"find the simplest solution possible, and only increase complexity when needed.\" Your gate is this rule turned into policy. Cite it so the thesis reads as practice, not contrarianism."
+          },
+          {
+            "label": "Anthropic — How we built our multi-agent research system (Jun 2025)",
+            "href": "https://www.anthropic.com/engineering/multi-agent-research-system",
+            "stance": "supports, with a number",
+            "why": "\"multi-agent systems use about 15× more tokens as chats\", and they need tasks \"where the value of the task is high enough to pay for the increased performance.\" That's the ROI gate in the builder's own words, and the honest replacement for 'agents are free.'"
+          },
+          {
+            "label": "Cognition (Walden Yan) — Don't Build Multi-Agents (Jun 2025)",
+            "href": "https://cognition.com/blog/dont-build-multi-agents",
+            "stance": "challenges",
+            "why": "The hidden cost of another agent is coordination and lost context, not tokens. It cuts against the org-chart picture: their fix is fewer agents with shared context, not a better-run roster. Worth one sentence of argument."
+          },
+          {
+            "label": "Gartner: over 40% of agentic AI projects canceled by end of 2027 (Jun 2025, via Reuters)",
+            "href": "https://www.thestar.com.my/tech/tech-news/2025/06/25/over-40-of-agentic-ai-projects-will-be-scrapped-by-2027-gartner-says",
+            "stance": "supports",
+            "why": "Cause: \"escalating costs and unclear business value.\" That's the outside-world version of your worth-it gate. (gartner.com blocked the fetch; this is the Reuters reprint.)"
+          },
+          {
+            "label": "Workday — Agent System of Record (Feb 2025)",
+            "href": "https://newsroom.workday.com/2025-02-11-The-Next-Generation-of-Workforce-Management-is-Here-Workday-Unveils-New-Agent-System-of-Record",
+            "stance": "argue with",
+            "why": "HR-for-agents is already a product: onboard agents 'with defined roles, skills, and secure access', then 'optimize the ROI'. Their order is onboard first, ROI later. Your thesis reverses it."
+          },
+          {
+            "label": "HBR / BCG — Why You Shouldn't Treat AI Agents Like Employees (May 2026)",
+            "href": "https://www.bcg.com/news/6may2026-why-you-shouldnt-treat-ai-agents-employees",
+            "stance": "challenges your title",
+            "why": "1,200+ managers: when AI was framed as an 'employee', they caught 18% fewer errors and pushed accountability onto the AI. The strongest counterpoint to an HR title. Argue that your department is a gate and a budget, not a personification. (HBR is paywalled; BCG's summary page.)"
+          }
+        ],
+        "crafting": "Credit cleanly: the department is Jeremy's coinage; the gate is your idea; neither is shipped. Never put 'first agent decides if the next deserves to exist' in quotes (it isn't on tape, and that's the line your panel caught). Gloss every bit of jargon in one plain clause: sub agents, spin up, validator ('a reviewer that only sees the goal and the result'), charters ('a job description'). Avoid 'not X, it's Y' constructions and tidy triads (checklist #7). Altman's one-person billion-dollar company is real (Fortune, Feb 2024: https://fortune.com/2024/02/04/sam-altman-one-person-unicorn-silicon-valley-founder-myth/); the 2026 'it came true' claims (Medvi, via Marginal Revolution / NYT) aren't verified here, so don't assert them. FOUR QUESTIONS ONLY YOU CAN ANSWER (each one fills a reader's ask): (1) Is there a specific agent or team you almost spun up and didn't? That's the scene where the gate says no. (2) How often has your 5+ approval actually said no or downsized a team? (3) Do you know what the six-persona panel cost in tokens, dollars or minutes? (4) Have you ever checked a panel against a single agent doing the same ranking? If you haven't, say so; that's honest too.",
+        "why": "This is the first post of the three, and it sets the honesty bar for the series. The vendor world (Workday, Microsoft's 'agent boss', OpenAI's onboarding language) is already selling HR for agents, and the 2026 BCG study says the employee framing makes managers worse at catching errors. Your open ground: the first control is a refusal, backed by the builders' own cost numbers, written by someone who admits which parts he hasn't built. All four simulated readers stayed for that admission, and all four wanted a real number or a real 'no'.",
+        "alt_titles": [
+          "(Locked: the spoken chapter name.) Subtitle candidates: 'Start an Agent Resources Department' · 'Its first job is saying no'"
+        ]
+      },
+      "chapterLink": "Chapter 1 of public Ep 2, 0:53–9:33 (https://readlossy.substack.com/p/a-system-that-builds-systems); tape 33:59–42:36",
+      "targetWords": {
+        "target": 1600,
+        "band": [
+          1400,
+          1900
+        ],
+        "rationale": "The audience brief puts podcast-derived posts at 1,400–2,200 words, and this is a single-stake post with one tactical spine, so it sits in the lower half. The comps set the ceiling: Anthropic's 'Building effective agents' runs about 3,300 words and Cognition's piece about 2,100, but both are reference guides; yours is one argument with receipts. A tight 1,500 beats a padded 2,100. If you come in under 1,400, the missing words are the scene where the gate said no and a real number, not more setup."
+      },
+      "similar": [
+        {
+          "label": "Read first (~14 min): Anthropic — Building effective AI agents",
+          "href": "https://www.anthropic.com/engineering/building-effective-agents",
+          "why": "~3,300 words. The builders' own rule: stay simple until complexity is proven to help. Your worth-it gate is this rule as policy, so know their exact wording before you write yours."
+        },
+        {
+          "label": "Read first (~9 min): Walden Yan (Cognition) — Don't Build Multi-Agents",
+          "href": "https://cognition.com/blog/dont-build-multi-agents",
+          "why": "~2,100 words. A second reason to say no: every extra agent costs coordination and context, not just tokens. It also argues against the org-chart picture your title invites."
+        },
+        {
+          "label": "Counterpoint (~14 min): Ethan Mollick — Making AI Work: Leadership, Lab, and Crowd",
+          "href": "https://www.oneusefulthing.org/p/making-ai-work-leadership-lab-and",
+          "why": "~3,200 words. Mollick says 'be biased towards allowing people to use AI'; heavy gatekeeping drives it into shadow use. Your post needs one sentence on why gating production agents differs from gating experimentation."
+        }
+      ],
+      "summary": "Writing plan ready (2026-11-17). Thesis: the first control an agent org needs is a worth-it gate before any new agent exists; Jeremy's department (interviews, reviews, budgets, levels) grows out of real need afterward. Receipts first: the six-persona panel and its fabricated-quote catch, the cost gate (5+ agents need Turner's yes), and the goal-only reviewer. Honest about what isn't built (the ROI gate, reviews, levels). Seasoned with Anthropic (15× tokens), Cognition, Gartner's 40%, Workday and the 2026 HBR/BCG counterpoint. Full verification notes: 20_research/05_p6_agent_hr_references.md.",
+      "feedback": []
+    },
     { id: "p7", title: "Simple Rules for a Self-Improving Team", stage: "idea", source: "ep4",
       titleNote: "Title = the spoken chapter name, exactly (Turner 2026-11-17). Already matched. Outline: ~/PodcastDraftBackups/editorial/ep4_paired_post_scaffolds.md §2.",
       chapterLink: "ep4 chapter 2 — episode timestamp 9:13 (tape 47:00–54:00)",

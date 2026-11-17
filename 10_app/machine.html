@@ -786,6 +786,11 @@ function planHTML(p, plan){
     if(plan.crafting) h += `<h5>Crafting direction</h5><p>${esc(plan.crafting)}</p>`;
     if(plan.why) h += `<h5>Why this post, in full</h5><p>${esc(plan.why)}</p>`;
     if(plan.alt_titles&&plan.alt_titles.length) h += `<h5>Alternate titles considered</h5><ul>`+plan.alt_titles.map(t=>`<li>${esc(t)}</li>`).join('')+`</ul>`;
+    /* ep4 chapter posts (2026-11-17): tape quotes, built-vs-not-built guard, audience panel, seasoning */
+    if(plan.tape_quotes&&plan.tape_quotes.length) h += `<h5>From the tape (timestamps = the published episode)</h5>`+plan.tape_quotes.map(q=>`<div class="quote">${esc(q.text)}<span class="meta"> — ${esc(q.who)} · ${esc(q.t)}${q.note?' · '+esc(q.note):''}</span></div>`).join('');
+    if(plan.built) h += `<h5>Built vs not built (keep it honest)</h5><ul>`+(plan.built.yes||[]).map(b=>`<li>✅ ${esc(b)}</li>`).join('')+(plan.built.no||[]).map(b=>`<li>⬜ ${esc(b)}</li>`).join('')+`</ul>`;
+    if(plan.audience&&plan.audience.length) h += `<h5>Audience panel (simulated readers, then the revision)</h5>`+plan.audience.map(a=>`<div class="fb-item"><b>${esc(a.reader)}</b><p><b>Lands:</b> ${esc(a.lands)}</p><p><b>Missing:</b> ${esc(a.missing)}</p><p><b>Cut:</b> ${esc(a.cut)}</p>${a.comment?`<p class="meta">Their comment: “${esc(a.comment)}”</p>`:''}</div>`).join('')+(plan.audience_changes?`<p><b>What changed in the plan because of them:</b> ${esc(plan.audience_changes)}</p>`:'');
+    if(plan.seasoning&&plan.seasoning.length) h += `<h5>Seasoning: ideas in the space to cite or argue with</h5>`+plan.seasoning.map(s=>`<div class="quote" style="font-style:normal"><a href="${s.href}" target="_blank" rel="noopener"><b>${esc(s.label)}</b></a>${s.stance?` <span class="meta">(${esc(s.stance)})</span>`:''}<br><span style="font-size:11.5px; color:var(--ink-soft)">${esc(s.why)}</span></div>`).join('');
   } else if(p.planFrom==='round3'){
     h += `<p>Couldn't load the round-3 plan (content_rounds/round3_content.json). The reference links below still work.</p>`;
   } else {
@@ -816,7 +821,7 @@ async function renderPost(id){
   const p = M.posts.find(x=>x.id===id);
   if(!p){ renderDesk(); return; }
   $('#bar-title').textContent = p.title;
-  $('#bar-sub').textContent = (p.source==='ep3'?'from episode 3':p.source==='ep2'?'idea bank · from episode 2 (lost)':'standalone')
+  $('#bar-sub').textContent = (p.source==='ep3'?'from episode 3':p.source==='ep2'?'idea bank · from episode 2 (lost)':p.source==='ep4'?'from public Ep 2 · A System That Builds Systems':'standalone')
     + (p.series ? ` · part ${p.series.part} of ${p.series.of}: ${p.series.role}` : '');
   const st = postStage(p);
 
