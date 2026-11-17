@@ -416,7 +416,7 @@ window.MACHINE = {
         "hook": "Open on the inversion. In the classic human rumor study (Allport & Postman, 1947), people retelling a story lost about 70% of the details within five or six retellings. Jeremy had an agent run the same game: a brief passed down five agents. The result: \"we lose no context through five steps\", but \"seven or eight different new directives added on for every additional step\" (15:41). One agent wrote \"the operator must be notified about this. And that was never a requirement\" (16:18). People forget, and these agents legislated. Every reader named that invented line as the best moment in the plan. Put it in the first 150 words.",
         "outline": [
           "1 · Scene (first ~150 words): the inversion and the invented rule. Be exact about provenance: this is Jeremy's test, one run, recounted on tape, and the 7–8 count is his. If Jeremy can share the hop-1 vs hop-5 brief, the side-by-side IS the scene (question 3). Embed chapter 2 (9:33–16:37) right after.",
-          "2 · Your own receipt, the same pattern in your system (your call to share). Since the podcast project's rulebook (CLAUDE.md) was created on 2026-08-29, it has grown by 23 lines and lost 1. The newest rule (§3.11, 2026-11-16) was written by one agent, your command center, to tell another agent how to treat its messages. It's still waiting for your confirmation. An agent adding a directive nobody asked for, in your own repo. Also: the frame's 'from now on' rule exists, with 0 entries logged in this project.",
+          "2 · Your own receipt, the same pattern in your system (your call to share). Since the podcast project's rulebook (CLAUDE.md) was created on 2026-08-29, it has grown by 23 lines and lost 1. Its newest rule (§3.11, 2026-11-16, relays from the command center count as you) is one you asked for. It was added on purpose, and like every other line it has no expiry or review date. That's the honest receipt: rules arrive and almost none leave. Also: the frame's 'from now on' rule exists, with 0 entries logged in this project.",
           "3 · The idea you brought, in one sentence (three readers: Gribbin is framing, keep it short): complexity from simple rules (9:36–9:48), with Reynolds' Boids (three rules, flocking) as the picture. Then your actual claim: 'if you can get the set of simple rules for how it operates and grows itself right…' (10:06).",
           "4 · Jeremy's mechanism, in plain words (manager: map 'template' to 'the master SOP'): one master template; any project can 'push an issue up' to change it; the factory decides; a new version goes out; every open project checks for it on start (10:56–12:44). One writer, many contributors of lessons. Cognition's 2026 piece says the same about multi-agent systems.",
           "5 · Tactical spine, the rules as a short list. Mark which exist: (a) one master template [you have this: the Relay Frame]; (b) lessons go up as requests, and only one place changes behavior [Jeremy has this; your 'from now on' log is unused here]; (c) new versions go out to everyone [Jeremy; not you]; (d) a rule for deleting rules [PROPOSAL, nobody on the tape has it]; (e) once a step is understood, it becomes plain code [you did this once: the iTunes clone]. Say 'I haven't built (d)' in the same paragraph as the thesis, not three sections later.",
@@ -534,7 +534,7 @@ window.MACHINE = {
             "comment": "When you prune that rule, who decides it wasn't wisdom?"
           }
         ],
-        "audience_changes": "Opens on the inversion (humans lose ~70%, these agents added rules) and the invented rule. Provenance is stated: Jeremy's one run, his count. Your own receipt was added: the rulebook grew +23/−1, and its newest rule was written by an agent. 'Self-improving' is made honest: a human editing a template, with the not-built deletion rule admitted inside the thesis paragraph. The deletion rule is now a proposal with real tests and the ACE warning against summarizing. Plain-language mapping added (template = master SOP), and one sentence that it works for human teams. Gribbin is cut to one line with Boids as the picture. Micro-factories and the depth guess are demoted. One writer's paragraph on who decides what counts as noise.",
+        "audience_changes": "Opens on the inversion (humans lose ~70%, these agents added rules) and the invented rule. Provenance is stated: Jeremy's one run, his count. Your own receipt was added: the rulebook grew +23/−1, and even the rules you ask for arrive with no expiry or review date. 'Self-improving' is made honest: a human editing a template, with the not-built deletion rule admitted inside the thesis paragraph. The deletion rule is now a proposal with real tests and the ACE warning against summarizing. Plain-language mapping added (template = master SOP), and one sentence that it works for human teams. Gribbin is cut to one line with Boids as the picture. Micro-factories and the depth guess are demoted. One writer's paragraph on who decides what counts as noise.",
         "seasoning": [
           {
             "label": "Gall's Law: John Gall, Systemantics (1975)",
@@ -573,7 +573,7 @@ window.MACHINE = {
             "why": "Names 'skill technical debt': skill libraries pile up defects as skills are added and patched. The 2026 research vocabulary for what your rulebook's +23/−1 shows."
           }
         ],
-        "crafting": "Attribution: the telephone test is Jeremy's, one run, recounted on tape. Never present 7–8 directives as a measured statistic, and don't cite the 'MIT or maybe Google' study (15:14): use Allport & Postman for the human baseline. Print 'John Gribbin' (he's misnamed on tape). The iTunes clone and the midnight cycle are from the full conversation, not the cut; say so if you use them. If you want a deterministic-code line, Anthropic's Agent Skills post says \"Because code is deterministic, this workflow is consistent and repeatable\" (https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills). Ohno's 'no standard, no kaizen' has no written source, so skip it or attribute it as 'a saying in lean circles'. Avoid 'not X, it's Y' (checklist #7). FOUR QUESTIONS ONLY YOU CAN ANSWER: (1) Any numbers for the iTunes clone (cost per run, v1 vs v3), and does it still run? (2) Have you ever deleted a rule from a CLAUDE.md or skill by hand? Which one, and why? That's the scene for the deletion rule. (3) Can Jeremy share the telephone-test artifact (hop 1 vs hop 5)? Ask him; it's the best possible opening. (4) Are you comfortable using the §3.11 story (an agent wrote a rule for agents, still awaiting your confirmation)? It's in the public repo already.",
+        "crafting": "Attribution: the telephone test is Jeremy's, one run, recounted on tape. Never present 7–8 directives as a measured statistic, and don't cite the 'MIT or maybe Google' study (15:14): use Allport & Postman for the human baseline. Print 'John Gribbin' (he's misnamed on tape). The iTunes clone and the midnight cycle are from the full conversation, not the cut; say so if you use them. If you want a deterministic-code line, Anthropic's Agent Skills post says \"Because code is deterministic, this workflow is consistent and repeatable\" (https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills). Ohno's 'no standard, no kaizen' has no written source, so skip it or attribute it as 'a saying in lean circles'. Avoid 'not X, it's Y' (checklist #7). FOUR QUESTIONS ONLY YOU CAN ANSWER: (1) Any numbers for the iTunes clone (cost per run, v1 vs v3), and does it still run? (2) Have you ever deleted a rule from a CLAUDE.md or skill by hand? Which one, and why? That's the scene for the deletion rule. (3) Can Jeremy share the telephone-test artifact (hop 1 vs hop 5)? Ask him; it's the best possible opening. (4) Do you want to use your own rulebook as the receipt (+23/−1 since August; even rules you requested, like §3.11, have no review date)? It's in the public repo already.",
         "why": "Post 2 of 3. Every reader landed on the same moment: an agent down a chain inventing a requirement. The research backs the turn. Human chains forget (Allport & Postman); LLM chains drift toward attractors (Perez et al.); and every extra instruction costs accuracy (IFScale). Your open ground is the missing rule nobody on the tape has, a rule for deleting rules, with your own repo as an honest receipt that you need it too.",
         "alt_titles": [
           "(Locked: the spoken chapter name.) Subtitle candidates: 'Five hops, nothing lost, seven new rules per hop' · 'People forget. These agents legislated.'"
@@ -605,14 +605,215 @@ window.MACHINE = {
           "why": "~2,800 words. 'Writes stay single-threaded' and other agents contribute intelligence, not actions. The same shape as Jeremy's factory: one writer to the template, many contributors of lessons."
         }
       ],
-      "summary": "Writing plan ready (2026-11-17). Thesis: agent chains don't forget your rules the way people do; they add their own. So a self-improving team needs a rule for deleting rules, which nobody on the tape has built, Turner included. Opens on the inversion (Allport & Postman's ~70% human loss vs Jeremy's agents adding 7–8 directives per hop, one inventing 'the operator must be notified'). Turner's own receipt: the rulebook grew +23/−1, and its newest rule was written by an agent. Seasoned with Gall's Law, Perez et al. (LLM telephone game), IFScale, ACE and SkillOps. Verification notes: 20_research/06_p7_simple_rules_references.md.",
+      "summary": "Writing plan ready (2026-11-17). Thesis: agent chains don't forget your rules the way people do; they add their own. So a self-improving team needs a rule for deleting rules, which nobody on the tape has built, Turner included. Opens on the inversion (Allport & Postman's ~70% human loss vs Jeremy's agents adding 7–8 directives per hop, one inventing 'the operator must be notified'). Turner's own receipt: the rulebook grew +23/−1 since August, and even rules he requested carry no review date. Seasoned with Gall's Law, Perez et al. (LLM telephone game), IFScale, ACE and SkillOps. Verification notes: 20_research/06_p7_simple_rules_references.md.",
       "feedback": []
     },
-    { id: "p8", title: "Delegation, Relinquishment, and Levelling Up Agents", stage: "idea", source: "ep4",
-      subtitleCandidate: "Ten Verified Runs, Then I Stop Checking",
-      titleNote: "Title = the spoken chapter name, exactly (Turner 2026-11-17: \"keep chapter names the same\"). Old title kept as a subtitle candidate. HONESTY FLAG: it reads as a shipped practice. The graduation is not built (on tape 18:52, 19:48) and the publish routine has 1 run, so Turner should reword it or frame it as a commitment. Outline: ~/PodcastDraftBackups/editorial/ep4_paired_post_scaffolds.md §3.",
-      chapterLink: "ep4 chapter 3 — episode timestamp 13:35 (tape 85:11–90:27)",
-      summary: "Delegated work comes back to you; relinquished work doesn't. The ten-verified-runs graduation ceremony — presented as a proposed discipline (Turner admits on tape he hasn't built it, 88:19), never as a shipped system. Gauntlet Borda winner (43 pts, on all six ballots)." },
+    {
+      "id": "p8",
+      "title": "Delegation, Relinquishment, and Levelling Up Agents",
+      "stage": "outlining",
+      "source": "ep4",
+      "subtitleCandidate": "Ten Verified Runs, Then I Stop Checking",
+      "titleNote": "Title = the spoken chapter name, exactly (Turner 2026-11-17: \"keep chapter names the same\"). HONESTY FLAG on the old subtitle: it reads as a shipped practice. The graduation isn't built (18:52, 19:48), and run 1 wasn't clean (see beat 6). Readers wanted 'relinquish' up front; a subtitle like 'Delegated work comes back to you. Relinquished work doesn't.' or 'My agent wouldn't take a relayed go' does that.",
+      "gate": "Writing plan ready (2026-11-17), built from the chapter 3 transcript, a 4-reader audience panel and verified references. Read the 3 pieces on the right to unlock the desk (~26 min), then write. Four questions only you can answer are at the bottom of the plan.",
+      "planInline": {
+        "size_words": "1,400–1,900",
+        "hook": "Open on the publish button for the very episode this post pairs with, told as a moment, not plumbing (the sci-fi and manager readers both lost the thread in the noun-heavy version). The podcast agent had staged everything. It stopped at publish, because that step is yours. You said 'go' to your command center, and it relayed the go. The podcast agent wouldn't treat a relayed go as yours. The command center did the click only because you'd said it directly, in its own chat. Every reader called this the real hook. The builder wants a title built on it; the sci-fi reader calls it 'loyal to your voice specifically'. Give the half-second at the button: what did it feel like to look at something that was waiting for you?",
+        "outline": [
+          "1 · Scene (first ~150 words): the publish button and the refused relay, in plain words. Be exact about how the gate held, because the skeptic will read 'the command center did it' as a bypass. Accurate version: the publish routine says only you click; the podcast agent's own operating rules required your word in its chat; a separate permission check blocked an agent commit the same night; the command center acted on your direct 'go'. So the gate held at your voice. Then the new wrinkle: afterward you asked for a rule (§3.11) that relays from the command center count as you. The podcast agent still holds out for your word in its own chat before it treats that rule as yours, and that loyalty-to-your-voice question is beat 7. Embed chapter 3 (16:37–22:17) after this.",
+          "2 · The distinction, with ONE quote and the rest paraphrased (every reader said the timestamp stack reads like a deposition): delegated work 'comes back to you and you're still managing it' (17:50); relinquished means 'I'm not gonna meddle' (18:42). It's a management idea you never needed with people (18:17) and do need with agents (18:33). The manager says it transfers straight to human teams, so say so in one line.",
+          "3 · The admission, early: 'I don't have like a relinquished skill' (18:52); 'I don't have a system here. So off the cuff…' (19:48). Put 'I'm proposing' in the thesis sentence itself, not in a later guard.",
+          "4 · Tactical spine: the ladder as a PROPOSAL (train → delegate with checked logs → relinquish after ten clean runs, 19:42–20:29), with the parts the readers demanded. (a) What counts as a clean run: zero edits to what the agent staged, nothing fixed after publish, verification passed. (b) What resets the count: a model change, a routine edit, the platform changing a button. (c) A demotion rule: any dirty run drops it back to delegated. Claude Code's auto mode already has one: 3 blocks in a row or 20 in a session sends you back to manual approval. (d) Levels per step, not per workflow (Parasuraman et al.): drafting can be relinquished while the publish decision stays yours. (e) Why ten? You picked it by feel on tape. Say so.",
+          "5 · The cost and the counterpoint: Jeremy's warning that measuring every agent grows 'exponentially' (21:03), and Bainbridge's 'Ironies of Automation': 'people can write down numbers without noticing what they are.' A counter measures how often something ran, not how well. Logs nobody reads are a diary. So relinquished work has to fail loudly. Then the twist from Anthropic's own data: in testing, humans approving commands caught only 13.6% of dangerous ones; auto mode caught 89%. 'A human checked it' isn't proof of quality either.",
+          "6 · Keep it honest, run 1 by your own definition: the publish routine has one full run (2026-11-16), and it wasn't clean. The upload limit forced you to drag the file in, the episode number was wiped and refilled, and the relay question stopped the click. So the count may be 0 of 10, not 1 of 10 (question 2). Skip the 2027-03-22 date math (the manager: cadence isn't trust); 'months, if nothing breaks' says it.",
+          "7 · Which steps never graduate, decided up front (manager: the list compliance will ask for): the publish click, anything irreversible or public, anything that spends money. The sci-fi reader's turn: you built something loyal to your voice. After ten clean runs, do you relinquish the work, or that loyalty? One paragraph, end on the question.",
+          "8 · Opinion stake as a claim, then close on the rule, not on Jeremy's 'a system that builds systems' (three readers: a podcast line, not an ending). Link posts 1 and 2 once, without recapping them."
+        ],
+        "tape_quotes": [
+          {
+            "who": "Jeremy",
+            "t": "17:08",
+            "text": "What can we delegate that we could never have done before?"
+          },
+          {
+            "who": "Turner",
+            "t": "17:46",
+            "text": "Delegate versus relinquish I find myself thinking of a lot too."
+          },
+          {
+            "who": "Turner",
+            "t": "17:50",
+            "text": "if you delegate something fundamentally you expect it to come back to you and you're still managing it"
+          },
+          {
+            "who": "Turner",
+            "t": "18:10",
+            "text": "I still don't trust you and … I'm gonna control the risk that I'm exposed to by insisting on doing a final review. But relinquishing is … you actually can just take this."
+          },
+          {
+            "who": "Turner",
+            "t": "18:17–18:33",
+            "text": "I didn't find that much use in that distinction when I manage people … With the agents, it strikes me as much more valuable"
+          },
+          {
+            "who": "Turner",
+            "t": "18:42",
+            "text": "I'm not gonna meddle. I'm not gonna go in and go check the assembly line on it 'cause relinquished that."
+          },
+          {
+            "who": "Turner",
+            "t": "18:52",
+            "text": "I don't have like a relinquished skill or anything that detailed"
+          },
+          {
+            "who": "Turner",
+            "t": "19:48",
+            "text": "I don't have a system here. So … off the cuff"
+          },
+          {
+            "who": "Turner",
+            "t": "20:10",
+            "text": "once you've done it right ten times through delegation, we upgrade this into a relinquished workflow"
+          },
+          {
+            "who": "Turner",
+            "t": "20:29",
+            "text": "I don't need to be part of the workflow. … the logs need to be there … this sort of relinquishment graduation ceremony"
+          },
+          {
+            "who": "Turner",
+            "t": "20:44",
+            "text": "if it's graduating, what's it graduating towards? … maintaining the same quality with less and less oversight from me. That should kind of be the metric."
+          },
+          {
+            "who": "Jeremy",
+            "t": "21:03",
+            "text": "as the number of agents grow, the work to manage them becomes exponentially greater"
+          }
+        ],
+        "pull_quotes": [
+          "Candidate: Delegated work comes back to you. Relinquished work doesn't. (Use once. The builder flagged it as overused when it's both the thesis and the pull-quote.)",
+          "Candidate: My agent wouldn't take a relayed 'go'.",
+          "Write your own. Readers flagged 'it's delegation, not relinquishment' and 'you haven't delegated, you've made more work to review' as 'not X, it's Y' shapes, and 'observability is the cost of relinquishment' as an aphorism doing evidence's job."
+        ],
+        "built": {
+          "yes": [
+            "Hard-gated steps written into routines: the publish routine says only you click (99_project_skills/06 §1, §4).",
+            "Gates that held on 2026-11-16: the podcast agent wouldn't act on a relayed go, and a permission check blocked an agent commit. Both are the agent platform's rules, not code you wrote. Say which is which.",
+            "Verification after the run: RSS item check plus a Spotify poll, recorded in the routine. That's the start of a log.",
+            "A written routine with run notes (publish routine run 1, Ep 2)."
+          ],
+          "no": [
+            "A run counter, a clean-run definition, a demotion rule, a graduation step.",
+            "Any workflow you've actually relinquished.",
+            "Reset conditions (model change, routine edit, platform change).",
+            "Your confirmation of §3.11 (relays count as you) in the podcast agent's own chat. You asked for the rule in the command center's chat on 11/16."
+          ]
+        },
+        "audience": [
+          {
+            "reader": "Hands-on agent builder",
+            "lands": "The relay refusal (an authority-propagation problem anyone running orchestrator→worker agents has hit: 'this is the post'), run 1 with an honest timeline, the 'what would let you stop checking' test, Jeremy's observability tax.",
+            "missing": "A clean-run definition and whether one dirty run resets the count; what the logs contain; whether the gate is a permission rule, a hook, or a sentence the model chooses to obey; what the relay sent and why it was refused; why ten; which publish steps could ever graduate.",
+            "cut": "'Could versus should', the timestamp stack, Jeremy's closing line, the recap of posts 1–2. Flagged several 'not X, it's Y' lines and the train/delegate/graduate triad for a thing that doesn't exist yet.",
+            "comment": "'Ten clean runs' needs a definition and a reset rule, or it's vibes with a counter. And was the publish gate a hard permission or a sentence in a skill file?"
+          },
+          {
+            "reader": "Manager / operator",
+            "lands": "The delegate/relinquish distinction (they'd use it at a leadership offsite), the 'what would let you stop checking' test, ten runs then graduate as something to pitch, Jeremy naming their fear about monitoring cost.",
+            "missing": "What a clean run is, who scores it, and whether a failure at #7 resets; a one-page rule for which tasks can get on the ladder (risk, reversibility, cost of error); what 'checking the logs' means for a non-engineer; an example outside publishing; why ten.",
+            "cut": "Most of the opening plumbing (keep: 'it stopped at publish because only I'm allowed to press it'), timestamps in the body, the 2027-03-22 date math (cadence isn't trust).",
+            "comment": "How do you decide up front which steps are permanently gated versus gated until proven? That's the list my compliance team will ask for."
+          },
+          {
+            "reader": "Skeptic tired of AI hype",
+            "lands": "The admission, 'Run 1 of 10' as a public counter, the relay refusal as a real safety property, 'some steps never graduate'.",
+            "missing": "A clean-run checklist, a demotion rule, counter-reset conditions (model update, skill edit, platform change), one near-miss a check caught, what's in the log and what alerts on it.",
+            "cut": "'A system that builds systems', 'could versus should', the people-vs-agents aside. Central contradiction to address: how do you measure quality while removing the thing that measures it? And make the gate story exact so it doesn't read as a bypass.",
+            "comment": "A counter isn't oversight, and logs nobody reads aren't observability. Publish the demotion rule alongside the promotion rule and I'll follow along to run 10."
+          },
+          {
+            "reader": "Sci-fi reader",
+            "lands": "The agent that refused a relayed go ('pure Murderbot': whose voice counts as the master's?); 'I'm not gonna meddle' (how a parent talks about a grown child); 'I don't have a system here'; permanent gates as an Asimov law you built without naming it.",
+            "missing": "The half-second at the button: relief, pride, unease that it waited for you. A question from the other side: what do ten clean runs look like to the agent? One line connecting this to your fiction.",
+            "cut": "Every body timestamp; jargon (command center, skills, observability → 'you can only stop watching if something else is watching'); the date math ('about four months, if nothing breaks').",
+            "comment": "You built something loyal to your voice specifically. After ten clean runs, do you relinquish the work, or do you relinquish that?"
+          }
+        ],
+        "audience_changes": "The opening is now a moment, not plumbing, and it states exactly how the gate held. 'I'm proposing' moved into the thesis sentence. The quote stack is cut to one quote plus paraphrase. The ladder gained what all four readers demanded: a clean-run definition, reset conditions, a demotion rule (with Claude Code's real demotion trigger as precedent), levels per step, and an honest 'ten was chosen by feel'. Bainbridge and Anthropic's own numbers are added as the counterpoint. Run 1 is re-scored honestly: it wasn't clean. The date math is gone. A never-graduates list is added. The ending is a rule plus the loyalty question, not Jeremy's slogan.",
+        "seasoning": [
+          {
+            "label": "Bainbridge — Ironies of Automation (Automatica, 1983)",
+            "href": "https://gwern.net/doc/sociology/technology/1983-bainbridge.pdf",
+            "stance": "challenges (strongest counterpoint)",
+            "why": "\"people can write down numbers without noticing what they are\": a direct hit on 'run counter + logs'. Also: \"automatic systems should fail obviously.\" Ten clean runs make you a worse checker on run eleven, so relinquished work must fail loudly."
+          },
+          {
+            "label": "Anthropic — Measuring AI agent autonomy in practice (Feb 2026)",
+            "href": "https://www.anthropic.com/research/measuring-agent-autonomy",
+            "stance": "supports",
+            "why": "Full auto-approve rises from ~20% of sessions for newer users to over 40% by 750 sessions, while interrupts rise too. People level agents up by experience, and oversight changes form instead of disappearing. That's your counter in everything but name."
+          },
+          {
+            "label": "Anthropic — Auto mode is now the default in Claude Code (Aug 2026)",
+            "href": "https://claude.com/blog/auto-mode-default-in-claude-code",
+            "stance": "challenges 'a human checked it'",
+            "why": "In testing, humans approving commands caught 13.6% of dangerous ones; auto mode caught 89%. It also has a built-in demotion: 3 blocks in a row or 20 in a session drops you back to manual. Precedent for your missing demotion rule. (Engineering detail: https://www.anthropic.com/engineering/claude-code-auto-mode)"
+          },
+          {
+            "label": "Management 3.0 — Delegation Poker / 7 levels of delegation (Jurgen Appelo)",
+            "href": "https://management30.com/practice/delegation-poker/",
+            "stance": "context",
+            "why": "Level 6 'Inquire' ('I will inquire after they decide') is your delegated; level 7 'Delegate' is relinquished. Appelo moves up 'when you see growth and maturity'. Your counter swaps that judgment for evidence."
+          },
+          {
+            "label": "SAE J3016 — levels of driving automation (2021)",
+            "href": "https://saemobilus.sae.org/content/j3016_202104",
+            "stance": "context",
+            "why": "The real dividing line is who's responsible: at levels 0–2 'you must constantly supervise'; at level 3 'when the feature requests, you must drive'; at levels 4–5 it 'will not require you to take over'. Level 3 is the awkward middle your ladder has to avoid."
+          },
+          {
+            "label": "Parasuraman, Sheridan & Wickens — Types and levels of human interaction with automation (IEEE SMC, 2000)",
+            "href": "https://doi.org/10.1109/3468.844354",
+            "stance": "supports",
+            "why": "Automation levels apply per function (gathering information, analyzing it, deciding, acting), not per system. So drafting can be relinquished while the publish decision stays yours by design. Your never-graduates list has a 25-year-old pedigree."
+          }
+        ],
+        "crafting": "The ten-run graduation is a proposal; say 'I'm proposing' in the thesis sentence. Tell the gate story exactly (see beat 1): the gate held at your voice. Distinguish what you wrote (the routine's 'only Turner clicks') from what the agent platform enforced (the relay refusal, the commit block). The METR time-horizon work (https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/) is optional context: a 50% horizon is a coin flip, not a basis for relinquishing anything. Don't quote METR's later Opus horizon figures; they weren't verified. Close on the rule, not the slogan. 'Levelling' is British spelling: keep it in the title, and use 'level up' in body text if you prefer. FOUR QUESTIONS ONLY YOU CAN ANSWER: (1) What did the moment at the publish button feel like? It's the scene. (2) By your own definition, was run 1 clean? If not, is this post 'run 0 of 10'? (3) What's your never-graduates list (publish, spending money, anything public)? (4) You asked for §3.11 (relays count as you). Will you confirm it to the podcast agent directly, and does that change your never-graduates list? The post is stronger if it says what you decided and why.",
+        "why": "Post 3 of 3, and the honesty test for the series: the chapter's big idea is one you say on tape you haven't built. Every reader trusted the admission and wanted the missing parts: a clean-run definition, a reset, a demotion rule. The research supplies precedent for each (Appelo's levels, Parasuraman's per-function automation, Claude Code's demotion trigger) and the strongest counterpoint (Bainbridge). The open ground is a public count that starts honestly, possibly at zero, with the steps that never graduate named up front.",
+        "alt_titles": [
+          "(Locked: the spoken chapter name.) Subtitle candidates: 'My agent wouldn't take a relayed go' · 'Delegated work comes back to you. Relinquished work doesn't.' · 'Ten Verified Runs, Then I Stop Checking' (only as a commitment, not a claim)"
+        ]
+      },
+      "chapterLink": "Chapter 3 of public Ep 2, 16:37–22:17 (https://readlossy.substack.com/p/a-system-that-builds-systems); tape 85:11–90:27",
+      "targetWords": {
+        "target": 1600,
+        "band": [
+          1400,
+          1900
+        ],
+        "rationale": "The audience brief puts podcast-derived posts at 1,400–2,200 words. This post carries one distinction and one proposed ladder, so it sits in the lower half. Bainbridge makes the case for the classics in ~5,000 words, but you're not writing a survey. If you're under 1,400, the missing words are the clean-run definition and the demotion rule, which every reader asked for. Don't add more quotes."
+      },
+      "similar": [
+        {
+          "label": "Counterpoint (~8 min): Adrian Colyer's summary of Bainbridge, Ironies of Automation",
+          "href": "https://blog.acolyer.org/2020/01/08/ironies-of-automation/",
+          "why": "~1,800 words. The 1983 paper in summary: the more reliable the automation, the worse the human monitor gets. The full paper (~22 min) is in the seasoning if you want the source quotes."
+        },
+        {
+          "label": "Read first (~9 min): Anthropic — Auto mode is now the default in Claude Code",
+          "href": "https://claude.com/blog/auto-mode-default-in-claude-code",
+          "why": "~2,100 words. Measured evidence that human approval catches less than people assume, and a real demotion trigger. Steal both ideas for your ladder."
+        },
+        {
+          "label": "Read first (~9 min): Laura Summers (Pydantic) — The Human-in-the-Loop is Tired (Feb 2026)",
+          "href": "https://pydantic.dev/articles/the-human-in-the-loop-is-tired",
+          "why": "~2,100 words. 'The satisfying part shrank. The exhausting part grew.' Oversight has a human cost, which is the reason to want relinquishment rather than merely tolerate it."
+        }
+      ],
+      "summary": "Writing plan ready (2026-11-17). Thesis (as a proposal): move a workflow from delegated (comes back for review) to relinquished (doesn't) on evidence, with a defined clean run, reset conditions and a demotion rule, while some steps never graduate. Turner hasn't built it and says so. Opens on the Ep 2 publish button: the podcast agent refused a relayed go, and the gate held at Turner's voice. Run 1 re-scored honestly (it wasn't clean). Seasoned with Bainbridge, Anthropic's autonomy study and auto-mode data, Appelo's delegation levels, SAE J3016 and Parasuraman et al. Verification notes: 20_research/07_p8_delegation_references.md.",
+      "feedback": []
+    },
 
     /* ---- idea bank: ep2 orphans (Jeremy's surviving track). Reusable ideas,
             not pending posts. Escalate any of them by saying so. ---- */

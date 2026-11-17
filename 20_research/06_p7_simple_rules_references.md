@@ -38,6 +38,6 @@ source. The main session re-checked that all 13 URLs below load (HTTP 200).
 `CLAUDE.md` in this project:
 - 462 lines at frame init (2026-08-29).
 - Five edits since then: +23 lines, −1.
-- The newest addition, §3.11 (2026-11-16), was written by the Command Center session and is still awaiting Turner's confirmation in the podcast chat.
+- The newest addition, §3.11 (2026-11-16), was requested by Turner in the Command Center chat (relayed). It was added on purpose, and like every rule it has no expiry or review date.
 
 `_settings_and_customizations.md` history has 0 entries in this project.
