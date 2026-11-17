@@ -52,6 +52,22 @@ window.MACHINE = {
       ],
       posts: ["p1","p2","p3"],
       note: "Final edit/review. Cut + VO done (edit 6acc15f6bd2b7feb98c7f836, rev 16). Remaining: your drag-reorder, the 104ms ear-check, a listen-through — then the export call is yours. The walkthrough view guides all of it."
+    },
+    {
+      id: "ep4",
+      title: "Ep 4 · A System That Builds Systems (public Ep 2)",
+      recorded: "2026-11-07",
+      stage: "final edit/review",
+      stages: ["recording","processing","final edit/review","published"],
+      stageIndex: 2,
+      runtime: "22:17 · 3 chapters · Eric AI narrator · In Practice theme + cards",
+      links: [
+        { label: "▶ Drafted episode — v7, 22:17 (play in Riverside editor)", href: "https://riverside.com/editor/ff632ab9-e8f9-4590-9f9a-b5494ada7044/6aefaf8bf693295f04217027/preview" },
+        { label: "Riverside project (all edits + raw recording)", href: "https://riverside.com/dashboard/studios/turner-tomlinsons-studio/projects/6aef3164e4150ec6f5242a9c" },
+        { label: "🔎 Gauntlet receipts (rounds 1 + 2 override)", view: "ep4gauntlet" }
+      ],
+      posts: ["p6","p7","p8"],
+      note: "V7 ASSEMBLED (edit 6aefaf8bf693295f04217027, rev 19, 22:17) — animated cards v2: FLOATING treatment (card drifts/rocks over a blurred blow-up of itself; phase-continuous across the theme→AI-intro cut). v6's zoom was rejected + its first upload rendered black in Riverside (missing resolution metadata — fixed, always pass resolution explicitly now). Carries from v5: narrator +3dB, 'read-lossy' pronunciation fix, locked intro master, outro fading in under 'That's a factory', theme, −13dB bridges, 177 filler mutes, Magic Audio. All earlier edits kept as reference. APPROVED 2026-11-16 (Turner + Jeremy). Exported MP3 (Riverside export 6afb72de78c6049d98aed383). Publish packet: ~/PodcastDraftBackups/editorial/ep4_public_ep2_publish_packet.md. Substack audio draft staged as public Ep 2 / S1 / full: readlossy.substack.com/publish/post/225286755. Remaining: MP3 attached (Turner drag or his in-chat OK to download) → Turner's publish click → verify RSS + Spotify."
     }
   ],
 
@@ -118,10 +134,13 @@ window.MACHINE = {
     },
 
     {
-      id: "p4", title: "The Vanishing Point",
-      stage: "outlining", source: "standalone",
+      id: "p4", title: "GRIM Vanishing Points: How to Aim at Where We're Going",
+      stage: "published", source: "standalone",
+      publishedUrl: "https://readlossy.substack.com/p/grim-vanishing-points-how-to-aim", publishedOn: "2026-11-10",
       series: { part: 1, of: 2, role: "where we're going", pair: "p5" },
-      gate: "Outline staged from the comps research with the three DCC rulings folded in. One blocking decision before lock: the attribution gate on \"the great reencode\" (see crafting direction).",
+      substackDraft: "https://readlossy.substack.com/publish/post/224347768",
+      grimFinal: "10_app/drafts/final/p4_vanishing-points.md",
+      gate: "2026-11-10: round-1 editorial applied (55 accepted edits, e-title rejected — GRIM stays in the title; e-series implemented: part two named, pending Turner's review). GRIM final re-encoded and staged as a Substack draft, parked on the publish-review modal. Attribution gate CLOSED: \"what I call the Great Re-encode Into Markdown\" coins it as his. Turner published it himself 2026-11-10.",
       planInline: {
         size_words: "1,100–1,500",
         hook: "Sutton discipline, zero runway: the thesis is the first sentence. 'Visible code is becoming a diagnostic symptom — like consciously noticing your own breathing — and natural language is the vanishing point software is converging toward.' No wind-up, no 'in the age of AI.' The essay then spends its whole length making that sentence feel obvious in retrospect, which is exactly how Software 2.0 and The Bitter Lesson both worked.",
@@ -182,6 +201,18 @@ window.MACHINE = {
       series: { part: 2, of: 2, role: "how we'll get there", pair: "p4" },
       summary: "Part two of the series The Vanishing Point opens: Vanishing Point is where we're going; this one is how we'll get there. Referenced from inside Vanishing Point. Title only so far, no plan yet. Before it locks: the title riffs on the line usually credited to William Gibson (\"the future is already here, it's just not very evenly distributed\"), whose origin is disputed, so verify how to credit it during research."
     },
+
+    /* ---- ep4 chapter-paired posts (gauntlet round 1, 2026-11-07). Ideation:
+            each pairs with an ep4 chapter; titles are candidates, Turner's call. ---- */
+    { id: "p6", title: "Start an Agent Resources Department", stage: "idea", source: "ep4",
+      chapterLink: "ep4 chapter 1 — episode timestamp 0:25 (tape 33:59–42:36)",
+      summary: "OPERATOR LOCK (round 2). The pitch for what AR should be: Jeremy coins the department — intake interview, role statements, rubric reviews, XP/level-32 maturity — and Turner adds the ROI gate before any new agent spins up. Alt title: \"We Don't Need HR, We Need an Agent Resources Department.\" Guard: never quote \"first agent decides if the next deserves to exist\" — not on tape." },
+    { id: "p7", title: "Simple Rules for a Self-Improving Team", stage: "idea", source: "ep4",
+      chapterLink: "ep4 chapter 2 — episode timestamp 9:13 (tape 47:00–54:00)",
+      summary: "OPERATOR LOCK (round 2): the self-growing team. Deep Simplicity (complexity from simple rules) → versioned factory template → the telephone test as the receipt: rules don't decay down a chain, they accrete (7–8 invented directives per hop). The command-center visualizer / zoom-the-floor material (6:45–16:25, 99:53–111:46) feeds this post's crafting direction: visibility is the precondition for self-growth." },
+    { id: "p8", title: "Ten Verified Runs, Then I Stop Checking", stage: "idea", source: "ep4",
+      chapterLink: "ep4 chapter 3 — episode timestamp 13:35 (tape 85:11–90:27)",
+      summary: "Delegated work comes back to you; relinquished work doesn't. The ten-verified-runs graduation ceremony — presented as a proposed discipline (Turner admits on tape he hasn't built it, 88:19), never as a shipped system. Gauntlet Borda winner (43 pts, on all six ballots)." },
 
     /* ---- idea bank: ep2 orphans (Jeremy's surviving track). Reusable ideas,
             not pending posts. Escalate any of them by saying so. ---- */

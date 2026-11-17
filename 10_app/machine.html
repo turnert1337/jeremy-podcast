@@ -207,6 +207,26 @@
   .savebar{display:flex; gap:9px; align-items:center; margin-top:11px; flex-wrap:wrap}
   .savebar .hint{font-size:11px; color:var(--ink-faint)}
 
+  /* gauntlet receipts */
+  .g-sec{background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); padding:14px 16px; margin-bottom:12px}
+  .g-sec h3{font-family:var(--display); font-size:14px; margin:0 0 8px}
+  .g-cast{display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:8px}
+  .g-cast div{border:1px solid var(--line); border-radius:8px; padding:8px 10px; font-size:12px}
+  .g-cast b{display:block; font-size:12.5px}
+  .g-pitch{border:1px solid var(--line); border-radius:10px; padding:10px 12px; margin:8px 0}
+  .g-pitch.win{border-color:var(--accent); box-shadow:0 0 0 1px var(--accent) inset}
+  .g-pitch .meta{font-family:var(--mono); font-size:10.5px; color:var(--ink-faint); margin-bottom:4px}
+  .g-pitch h4{margin:0 0 5px; font-size:13.5px; font-family:var(--display)}
+  .g-pitch p{margin:4px 0; font-size:12.5px; line-height:1.55}
+  .g-q{border-left:3px solid var(--line-strong); padding:2px 10px; margin:5px 0; font-size:12px; font-style:italic; color:var(--ink-soft)}
+  .g-q small{font-style:normal; font-family:var(--mono); font-size:10px; color:var(--ink-faint)}
+  .g-tbl{width:100%; border-collapse:collapse; font-size:12px}
+  .g-tbl th,.g-tbl td{border-bottom:1px solid var(--line); padding:5px 8px; text-align:left; vertical-align:top}
+  .g-tbl th{font-size:10.5px; text-transform:uppercase; letter-spacing:.06em; color:var(--ink-faint)}
+  .g-dec{font-weight:700}
+  .g-dec.chapter{color:var(--c-draft-ink)} .g-dec.bench{color:var(--ink-soft)} .g-dec.cut{color:var(--ink-faint)}
+  .g-note{font-size:11.5px; color:var(--ink-faint); margin-top:6px}
+
   /* walkthrough */
   .step{display:flex; gap:12px; background:var(--panel); border:1px solid var(--line); border-radius:var(--radius);
     box-shadow:var(--shadow); padding:14px 16px; margin-bottom:10px}
@@ -1468,6 +1488,65 @@ async function renderPost(id){
 }
 
 /* ================= RIVERSIDE WALKTHROUGH (s8) ================= */
+/* ============ GAUNTLET RECEIPTS (persona round deep-dive on an episode card) ============ */
+/* Data lives OUTSIDE the repo: ~/PodcastDraftBackups/editorial/<id>.json via /editorial?id=.
+   Quotes unpublished tape, so it must never move into git. Render-only here. */
+async function renderGauntlet(id){
+  $('#bar-title').textContent = 'Gauntlet receipts';
+  $('#bar-sub').textContent = 'every pitch, every rank, and what was set aside';
+  content.innerHTML = '<p style="color:var(--ink-faint)">Loading receipts…</p>'; content.classList.add('wide');
+  const r = await fetch('/editorial?id='+encodeURIComponent(id)).then(r=>r.ok?r.json():null).catch(()=>null);
+  const d = r && r.doc;
+  if(!d){ content.innerHTML = '<div class="g-sec"><h3>No receipts yet</h3><p style="font-size:12.5px">The round data isn\'t on disk yet (editorial/'+esc(id)+'.json). It lands when the gauntlet finishes.</p></div>'; return; }
+  $('#bar-title').textContent = esc(d.title || 'Gauntlet receipts');
+  const castByKey = {}; (d.cast||[]).forEach(c=>castByKey[c.key]=c);
+  let h = `<div class="g-sec"><h3>${esc(d.headline||'Round '+(d.round||1))}</h3>
+    <p style="font-size:12.5px;line-height:1.6">${esc(d.method||'')}</p>
+    <p class="g-note">${esc(d.date||'')} · episode ${esc(d.episode||'')} · ${(d.pitches||[]).length} pitches from ${(d.cast||[]).length} personas</p></div>`;
+  if(d.assembly){
+    const a = d.assembly;
+    h += `<div class="g-sec"><h3>What got built from it</h3>
+      <p style="font-size:12.5px">${esc(a.edit||'')} · ${esc(a.runtime||'')} · ${esc(a.voice||'')}</p>
+      <table class="g-tbl"><tr><th>#</th><th>Chapter</th><th>Episode</th><th>Tape</th><th>Post</th></tr>` +
+      (a.chapters||[]).map(c=>`<tr><td>${c.n}</td><td>${esc(c.title)}</td><td style="font-family:var(--mono);font-size:10.5px">${esc(c.episodeStart)}</td><td style="font-family:var(--mono);font-size:10.5px">${esc(c.tape)}</td><td><a href="?view=post&id=${esc(c.post)}">${esc(c.post)}</a></td></tr>`).join('') +
+      `</table>${a.seams?`<p class="g-note">${esc(a.seams)}</p>`:''}</div>`;
+  }
+  h += `<div class="g-sec"><h3>The cast</h3><div class="g-cast">` +
+    (d.cast||[]).map(c=>`<div><b>${esc(c.name)}</b>${esc(c.lens||'')}</div>`).join('') + `</div></div>`;
+  if(d.borda && d.borda.table){
+    h += `<div class="g-sec"><h3>Cross-rank (Borda count — higher is better)</h3><table class="g-tbl"><tr><th>#</th><th>Pitch</th><th>From</th><th>Points</th><th>Decision</th></tr>` +
+      d.borda.table.map((row,i)=>{
+        const dec = (d.slate||[]).find(s=>s.pitchId===row.pitchId) || {};
+        const cls = /chapter/i.test(dec.decision||'') ? 'chapter' : /bench/i.test(dec.decision||'') ? 'bench' : 'cut';
+        return `<tr><td>${i+1}</td><td><a href="#${esc(row.pitchId)}">${esc(row.title)}</a></td><td>${esc((castByKey[row.persona]||{}).name||row.persona)}</td><td>${row.points}</td><td class="g-dec ${cls}">${esc(dec.decision||'—')}</td></tr>`;
+      }).join('') + `</table>${d.borda.notes?`<p class="g-note">${esc(d.borda.notes)}</p>`:''}</div>`;
+  }
+  if(d.slate){
+    h += `<div class="g-sec"><h3>The slate — what made it, what didn't, and why</h3>` +
+      d.slate.map(s=>{const p=(d.pitches||[]).find(x=>x.id===s.pitchId)||{};
+        const cls = /chapter/i.test(s.decision||'') ? 'chapter' : /bench/i.test(s.decision||'') ? 'bench' : 'cut';
+        return `<p style="font-size:12.5px;margin:6px 0"><span class="g-dec ${cls}">${esc(s.decision)}</span> — <a href="#${esc(s.pitchId)}">${esc(p.title||s.pitchId)}</a><br><span style="color:var(--ink-soft)">${esc(s.why||'')}</span></p>`;}).join('') + `</div>`;
+  }
+  h += `<div class="g-sec"><h3>Every pitch, verbatim from its persona</h3>` +
+    (d.pitches||[]).map(p=>{
+      const win = (d.slate||[]).some(s=>s.pitchId===p.id && /chapter/i.test(s.decision||''));
+      return `<div class="g-pitch${win?' win':''}" id="${esc(p.id)}">
+      <div class="meta">${esc((castByKey[p.persona]||{}).name||p.persona)} · self-rank #${p.selfRank||'—'} · snippet ${esc(p.snippet&&p.snippet.range||'—')}</div>
+      <h4>${esc(p.title)}</h4>
+      ${p.pitch?`<p>${esc(p.pitch)}</p>`:''}
+      ${p.snippet&&p.snippet.desc?`<p><b>Snippet:</b> ${esc(p.snippet.desc)}</p>`:''}
+      ${(p.quotes||[]).map(q=>`<div class="g-q">"${esc(q.text)}" <small>— ${esc(q.speaker)} ${esc(q.t)}</small></div>`).join('')}
+      </div>`;}).join('') + `</div>`;
+  if(d.alsoConsidered && d.alsoConsidered.length){
+    h += `<div class="g-sec"><h3>Also on the tape, pitched by no one</h3><table class="g-tbl"><tr><th>Segment</th><th>Tape</th><th>Why it stayed on the floor</th></tr>` +
+      d.alsoConsidered.map(a=>`<tr><td>${esc(a.segment)}</td><td style="font-family:var(--mono);font-size:10.5px">${esc(a.t)}</td><td>${esc(a.why)}</td></tr>`).join('') + `</table></div>`;
+  }
+  if(d.warnings && d.warnings.length){
+    h += `<div class="g-sec"><h3>Flags</h3>` + d.warnings.map(w=>`<p style="font-size:12.5px;margin:4px 0">⚠ ${esc(w)}</p>`).join('') + `</div>`;
+  }
+  content.innerHTML = h;
+}
+
 function renderWalkthrough(){
   $('#bar-title').textContent = 'Riverside walkthrough — Ep 3 final edit';
   $('#bar-sub').textContent = 'edit 6acc15f6… · rev 16 · 20:46.8';
@@ -1536,6 +1615,7 @@ function route(){
     else if(v==='desk') renderDesk();
     else if(v==='post') renderPost(q.get('id'));
     else if(v==='walkthrough') renderWalkthrough();
+    else if(v==='ep4gauntlet') renderGauntlet('ep4gauntlet');
     else if(v==='hardware') renderHardware();
     else renderHome();
   }catch(e){ renderHome(); }
