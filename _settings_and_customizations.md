@@ -45,6 +45,14 @@ This block lists customization vectors the agent will surface to the operator on
      Most-recent-first: prepend the new entry just below this comment.
      Never edit or remove existing entries. -->
 
+- **2026-12-07 23:05 · One-button VO recorder, no playback.** All future VO capture screens: a single record button per take — press to record, press again to re-record over it, no playback player ("either I nailed it or I didn't"). Paired standing gate: every captured take is whisper-transcribed and fact-checked against the script and the actual episode cut before selection. Files touched: `../in-practice-machine-v2/machinery/v3_screen_notes.md` · op: Turner (chat, 2026-12-07).
+
+- **2026-12-07 20:45 · Tool screens carry a live annotation layer.** Every interactive tool screen ships with an always-open annotation box (never gated behind using the tool), select-text → annotate, and playhead-timestamp stamping during audio playback; saved annotations merge to state and render back on the same screen as its historical record. Files touched: `../in-practice-machine-v2/docs/tasks/t8_timing_editor.html` · `../in-practice-machine-v2/machinery/v3_screen_notes.md` · op: Turner (chat, 2026-12-07: "I can't access the annotation comment box before fiddling with the settings… let me live annotation at time-stamp… freehand annotate any text on the screen that I select… keep this stuff as historical visual artifacts with my annotation on them").
+
+- **2026-12-07 19:42 · Annotations live on the artifact.** Operator notes render inline on the exact card/row they annotate in the published page; GitHub issues/commits are the ferry and durable store, the page is the display. Files touched: `../in-practice-machine-v2/docs/tasks/t8_pick_music.html` (per-card note rendering) · `../in-practice-machine-v2/machinery/v3_screen_notes.md` · op: Turner (issue #4, 2026-12-07: "annotation should be hoovered up in the artifact, and you can ferry it back to commits or github notes or wherever makes sense").
+
+- **2026-12-07 19:25 · Focus-shift delivery.** After the machine finishes a processing pass, the hand-back shifts focus on the operator's machine to the screen where his next action happens (AppleScript/Chrome focus); chat text carries status, the screen carries the action. Files touched: `../in-practice-machine-v2/machinery/v3_screen_notes.md` (standing pattern, encoded 2026-12-07) · this file · op: Turner (chat, 2026-12-07: "delivery of the next update paired with what you need from me should happen with you shifting focus on my machine to the screen you need me to do something next on").
+
 _(No customizations recorded yet. This is a clean frame.)_
 
 ---

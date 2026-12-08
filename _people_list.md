@@ -35,7 +35,7 @@ Roles use these tags (extend as needed, but document any new tag in your project
 
 | # | Name | Role | Org / team | Channel | Last touched | Status |
 |---|------|------|------------|---------|--------------|--------|
-| _(none yet)_ | _(populated by `/people-list-update` during intake or as the project runs)_ | | | | | |
+| 1 | Jeremy Hodge | lead (co-host) | thryv.ing (his agency) | jeremy@thryv.ing · GitHub `thejeremyhodge` · Discord | 2026-11-21 | active |
 
 ---
 
@@ -58,8 +58,20 @@ Roles use these tags (extend as needed, but document any new tag in your project
 **Touchpoints (append-only, newest at bottom):**
 
 - YYYY-MM-DD — [one-line context: what happened, where, outcome]
-- YYYY-MM-DD — [next entry]
 ```
+
+### 1 — Jeremy Hodge
+
+- **Role:** lead (co-host of "In Practice with Jeremy & Turner")
+- **Org / team:** runs his own AI agency (~68 agents; domain thryv.ing)
+- **Channel:** email jeremy@thryv.ing (Turner confirmed in chat 2026-11-21); GitHub `thejeremyhodge` (verified: that account's public commits are authored jeremy@thryv.ing, profile name Jeremy Hodge); Discord (mentioned on tape)
+- **Why they're involved:** co-host; collaborator on the In Practice Machine repo; posts episode snippets to X
+- **First touched:** 2026-08-29 (first recorded session in Riverside)
+- **Last touched:** 2026-11-21
+
+**Touchpoints (append-only, newest at bottom):**
+
+- 2026-11-21 — Recorded session 5 (~145 min, Riverside). Proposed repo-per-podcast collaboration via issues (on tape, 146:55). To be invited as collaborator on `in-practice-machine-v1` once the repo is pushed.
 
 ---
 

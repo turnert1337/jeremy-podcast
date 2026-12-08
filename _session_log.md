@@ -9,6 +9,39 @@
 
 <!-- Session entries below this line. Most recent at top. -->
 
+## 2026-12-08 -- Session 2: 5EA assembled end-to-end; music + pipeline locked durable
+**Phase:** Production — session-5/6 close-out (in-practice-machine-v2)
+**Decisions:**
+- **Brass Sprint is the show theme** ("this one for sure"); originals de-voiced and rejected (Fieldnotes: "absolutely not"); bed = groove-body loop of the winner; end sting = drum tag @80%, 2s.
+- **Centered-ramp model locked for all episodes:** global gap 0.75s + global ramp 6s (every fade contains the gap, bleeds both ways) · leadIn 3s · duck 40% · bridge 55% · endPad 1 beat → tag → end. Stored in `machinery/assembly/locked_settings.json`.
+- **Loudness normalization (−16 LUFS, every element + master) is ALWAYS the final polishing step** — root cause of the narration-vs-chapter mismatch.
+- **Whisper fact-check gate is mandatory** on every VO take (catches wrong-episode scripts, flubbed reads, and mid-take trigger-word directives — found Turner's tic-tac take, logged D29).
+- **Operator UX rules now standing:** one-button no-playback VO recorder · live annotation layer on every tool screen (select-text + playhead stamps) · one-click local submit (drop-box server, same-origin) · focus-shift delivery · per-episode metadata review screen before publish.
+- **Durability install:** `machinery/audio_assembly_spec.md` written model-agnostic — next runner may be Opus or GPT; the spec, not session memory, is the authority.
+**Completed:**
+- Music lane start-to-finish: 10 candidates (5 synth + 3 de-voiced originals + 2 later batches), intro mockups under Turner's VO, winner locked, two seamless beds, 6 flourish options.
+- VO capture ×2 rounds on local drop-box screens; first-round scripts caught describing the WRONG episode (fixed from the cut's aligned transcript); 9 takes whisper-verified; 2 bad takes swapped out.
+- Full 5EA master assembled: 23:47, −16 LUFS, centered ramps, ID3v2 chapters embedded, all 5 seams transcript-verified. At `in-practice-machine-v2/exports_local/s5ea_final.mp3`.
+- 5A metadata review screen live (11 items, where-badges, editable suggestions, one-click lock); artifact pushed.
+- Repo infrastructure: assembly spec + templates + locked settings; MACHINE_RUN rows 23–37; directive log D24–D29; state merges of every annotation; ~15 commits pushed to main today.
+**Subs:** 0 (this session; the v2 run's 5 Sonnet sub-agents are logged in `reports/07_s6_session_receipt.md`)
+**Pending:**
+- Turner: metadata lock on the screen → machine applies + stages Substack packet → **his publish click** (5EA, today).
+- Cover art decision (only OPEN metadata item — no asset in repo).
+- 5EB re-slot (Mon Dec 7 slot slipped), staging + its own VO/metadata pass from the spec.
+- Jeremy: accept the collaborator invite (his agent 403s until then) · music blessing (t8v5) · shorts links.
+- v2 session receipt finalization with real token totals at close-out; transcripts publication stays Turner's click.
+**Next session starts with:** Ensure the drop-box server is up (`scratchpad vo_poc/server.py`, :8765), focus `localhost:8765/metadata.html` on Turner's machine, and pick up `uploads/s5a_metadata.json` the moment he one-click locks — then re-tag if needed, stage the Substack packet, and hand him the publish click.
+**Status snapshot:**
+- 5EA master | assembled + seam-QA'd | awaiting metadata lock + publish click
+- music lane | LOCKED (Brass Sprint + settings json) | —
+- metadata screen | live on operator machine | operator lock
+- 5EB | not staged, slot slipped | needs re-slot call
+- assembly pipeline | durable in machinery/ | —
+- master tasklist | STALE (last refactored 2026-09-04) | needs refactor-tasklist pass
+**Git:** committed (ef1ac7a) on branch main — "Session 2 log: 5EA assembled; music + pipeline locked durable"
+
+
 ## 2026-09-04 -- Session 1: Episode 1 shipped — edit, art, Substack, published
 **Phase:** Launch
 **Decisions:**
