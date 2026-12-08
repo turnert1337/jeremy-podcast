@@ -39,7 +39,7 @@
 - 5EB | not staged, slot slipped | needs re-slot call
 - assembly pipeline | durable in machinery/ | —
 - master tasklist | STALE (last refactored 2026-09-04) | needs refactor-tasklist pass
-**Git:** committed (ef1ac7a) on branch main — "Session 2 log: 5EA assembled; music + pipeline locked durable"
+**Git:** committed (6194af3) on branch main — "Session 2 log: 5EA assembled; music + pipeline locked durable"
 
 
 ## 2026-09-04 -- Session 1: Episode 1 shipped — edit, art, Substack, published
